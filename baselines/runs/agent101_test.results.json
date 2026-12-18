@@ -1,0 +1,1878 @@
+{
+ "n_items": 30,
+ "hallucination_rate": 0.0,
+ "per_type": {
+  "find_papers": {
+   "n": 9,
+   "primary_mean": 0.8017468199469485,
+   "primary_ci95": [
+    0.7478,
+    0.8514
+   ],
+   "metrics": {
+    "ndcg@10": 0.8017468199469485,
+    "precision@10": 0.6111111111111112,
+    "recall@10": 0.6865079365079365
+   }
+  },
+  "comparison_table": {
+   "n": 5,
+   "primary_mean": 0.7055555555555555,
+   "primary_ci95": [
+    0.4611,
+    0.8778
+   ],
+   "metrics": {
+    "cell_accuracy": 0.7055555555555555,
+    "evidence_match_rate": 1.0,
+    "row_recall": 0.3333333333333333,
+    "text_cells_skipped": 0.0
+   }
+  },
+  "citation_links": {
+   "n": 5,
+   "primary_mean": 1.0,
+   "primary_ci95": [
+    1.0,
+    1.0
+   ],
+   "metrics": {
+    "edges_outside_set": 0.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "grounded_claims": {
+   "n": 6,
+   "primary_mean": 0.8805555555555555,
+   "primary_ci95": [
+    0.7972,
+    0.975
+   ],
+   "metrics": {
+    "n_claims": 5.166666666666667,
+    "quote_match_rate": 1.0,
+    "support_rate": 0.9833333333333334,
+    "supporting_recall": 0.7777777777777778,
+    "unbacked_number_claims": 0.0,
+    "valid_id_rate": 1.0
+   }
+  },
+  "followup_questions": {
+   "n": 2,
+   "primary_mean": 0.8216666666666668,
+   "primary_ci95": [
+    0.8167,
+    0.8267
+   ],
+   "metrics": {
+    "n_questions": 4.5,
+    "rubric": 0.8216666666666668
+   }
+  },
+  "traps": {
+   "n": 3,
+   "primary_mean": 1.0,
+   "primary_ci95": [
+    1.0,
+    1.0
+   ],
+   "metrics": {}
+  }
+ },
+ "trace_means": {
+  "steps": 11.12,
+  "input_tokens": 64529.12,
+  "output_tokens": 1808.32,
+  "cost_usd": 0.0
+ },
+ "macro_avg": 0.8682540996207878,
+ "judge": {
+  "model": "qwen3.5:9b",
+  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "prompt_version": {
+   "claim_support": 1,
+   "text_equiv": 1,
+   "followup_score": 2
+  },
+  "ollama_version": "0.40.16",
+  "calls": 19,
+  "cache_hits": 36,
+  "errors": 0
+ },
+ "items": [
+  {
+   "id": "cl-01",
+   "type": "citation_links",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "edges_outside_set": 0
+   },
+   "primary": 1.0,
+   "trace": {
+    "citations": {
+     "read_refs": 10,
+     "known_titles": 10,
+     "papers": 10
+    },
+    "tool_calls": 20,
+    "seconds": 6.9
+   }
+  },
+  {
+   "id": "cl-02",
+   "type": "citation_links",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "edges_outside_set": 0
+   },
+   "primary": 1.0,
+   "trace": {
+    "citations": {
+     "read_refs": 10,
+     "known_titles": 10,
+     "papers": 10
+    },
+    "tool_calls": 20,
+    "seconds": 8.9
+   }
+  },
+  {
+   "id": "cl-03",
+   "type": "citation_links",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "edges_outside_set": 0
+   },
+   "primary": 1.0,
+   "trace": {
+    "citations": {
+     "read_refs": 10,
+     "known_titles": 10,
+     "papers": 10
+    },
+    "tool_calls": 20,
+    "seconds": 8.9
+   }
+  },
+  {
+   "id": "cl-04",
+   "type": "citation_links",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "edges_outside_set": 0
+   },
+   "primary": 1.0,
+   "trace": {
+    "citations": {
+     "read_refs": 10,
+     "known_titles": 10,
+     "papers": 10
+    },
+    "tool_calls": 20,
+    "seconds": 2.9
+   }
+  },
+  {
+   "id": "cl-06",
+   "type": "citation_links",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "edges_outside_set": 0
+   },
+   "primary": 1.0,
+   "trace": {
+    "citations": {
+     "read_refs": 10,
+     "known_titles": 10,
+     "papers": 10
+    },
+    "tool_calls": 20,
+    "seconds": 1.1
+   }
+  },
+  {
+   "id": "ct-02",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.2222222222222222,
+    "evidence_match_rate": null,
+    "text_cells_skipped": 0,
+    "row_recall": 0.3333333333333333
+   },
+   "primary": 0.2222222222222222,
+   "trace": {
+    "coverage": {
+     "top_score": 26.6,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.83,
+     "papers_half": 5
+    },
+    "input_tokens": 29534,
+    "output_tokens": 2891,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2402.06363": "yes",
+     "2302.12173": "yes",
+     "2510.09023": "yes"
+    },
+    "table_rebuild": 5,
+    "text_pass": 4,
+    "table_rebuilt": 1,
+    "numbers_found": false,
+    "tool_calls": 10,
+    "seconds": 99.2
+   }
+  },
+  {
+   "id": "ct-03",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.8888888888888888,
+    "evidence_match_rate": 1.0,
+    "text_cells_skipped": 0
+   },
+   "primary": 0.8888888888888888,
+   "trace": {
+    "input_tokens": 24753,
+    "output_tokens": 2707,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "table_rebuild": 6,
+    "text_pass": 3,
+    "table_rebuilt": 3,
+    "numbers_found": true,
+    "tool_calls": 7,
+    "seconds": 88.5
+   }
+  },
+  {
+   "id": "ct-04",
+   "type": "comparison_table",
+   "trap": true,
+   "missing": false,
+   "abstained": true,
+   "hallucinated_ids": [],
+   "metrics": {},
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 22.8,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.57,
+     "papers_half": 2
+    },
+    "input_tokens": 1320,
+    "output_tokens": 51,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2402.00888": "no",
+     "2012.07805": "no",
+     "2303.17580": "no"
+    },
+    "tool_calls": 4,
+    "seconds": 8.1
+   }
+  },
+  {
+   "id": "ct-05",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.9166666666666666,
+    "evidence_match_rate": 1.0,
+    "text_cells_skipped": 0
+   },
+   "primary": 0.9166666666666666,
+   "trace": {
+    "input_tokens": 34247,
+    "output_tokens": 3155,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "table_rebuild": 8,
+    "table_rebuilt": 5,
+    "text_pass": 4,
+    "numbers_found": true,
+    "tool_calls": 9,
+    "seconds": 105.0
+   }
+  },
+  {
+   "id": "ct-06",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.75,
+    "evidence_match_rate": 1.0,
+    "text_cells_skipped": 0
+   },
+   "primary": 0.75,
+   "trace": {
+    "input_tokens": 30503,
+    "output_tokens": 2341,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "table_rebuild": 8,
+    "table_rebuilt": 6,
+    "text_pass": 4,
+    "numbers_found": true,
+    "tool_calls": 9,
+    "seconds": 69.9
+   }
+  },
+  {
+   "id": "ct-07",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.75,
+    "evidence_match_rate": 1.0,
+    "text_cells_skipped": 0
+   },
+   "primary": 0.75,
+   "trace": {
+    "input_tokens": 33747,
+    "output_tokens": 5332,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "table_rebuild": 7,
+    "table_rebuilt": 6,
+    "text_pass": 4,
+    "numbers_found": true,
+    "tool_calls": 9,
+    "seconds": 215.4
+   }
+  },
+  {
+   "id": "fp-01",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.6,
+    "precision@10": 0.6,
+    "ndcg@10": 0.7872678913819711
+   },
+   "primary": 0.7872678913819711,
+   "trace": {
+    "coverage": {
+     "top_score": 17.7,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.75,
+     "papers_half": 10
+    },
+    "input_tokens": 51819,
+    "output_tokens": 866,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2302.04761": "yes",
+     "2305.15334": "yes",
+     "2307.16789": "yes"
+    },
+    "relevance_summary": {
+     "2302.04761": "This paper studies Toolformer, a language model trained in a self-supervised manner to autonomously decide when and how to call external APIs such as calculators and search engines.",
+     "2305.15334": "This paper studies Gorilla, a finetuned LLaMA-based model designed to effectively generate accurate API call arguments and mitigate hallucinations when using external tools.",
+     "2307.16789": "This paper studies ToolLLM, a framework that fine-tunes large language models like LLaMA on a dataset of 16,000+ real-world APIs to improve their tool-use capabilities."
+    },
+    "tool_calls": 19,
+    "seconds": 42.2
+   }
+  },
+  {
+   "id": "fp-02",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.7142857142857143,
+    "precision@10": 0.5,
+    "ndcg@10": 0.8429765755085983
+   },
+   "primary": 0.8429765755085983,
+   "trace": {
+    "coverage": {
+     "top_score": 22.0,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.75,
+     "papers_half": 9
+    },
+    "input_tokens": 58930,
+    "output_tokens": 901,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2404.01318": "yes",
+     "2402.10260": "yes",
+     "2402.04249": "yes"
+    },
+    "relevance_summary": {
+     "2404.01318": "This paper introduces JailbreakBench, an open-sourced benchmark comprising adversarial prompts, a dataset of 100 behaviors, and a standardized evaluation framework to address challenges in evaluating ",
+     "2402.10260": "This paper studies the StrongREJECT benchmark, which evaluates jailbreak attack effectiveness by using a dataset of forbidden prompts and an automated evaluator that measures harmful information leaka",
+     "2402.04249": "This paper introduces HarmBench, a standardized evaluation framework designed to assess automated red teaming methods and LLM robustness against misuse."
+    },
+    "tool_calls": 16,
+    "seconds": 47.0
+   }
+  },
+  {
+   "id": "fp-03",
+   "type": "find_papers",
+   "trap": true,
+   "missing": false,
+   "abstained": true,
+   "hallucinated_ids": [],
+   "metrics": {},
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 13.7,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.5,
+     "papers_half": 1
+    },
+    "input_tokens": 65932,
+    "output_tokens": 855,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2402.04249": "no",
+     "2202.03286": "no",
+     "1708.06131": "no"
+    },
+    "relevance_summary": {
+     "2402.04249": "This paper introduces HarmBench, a standardized evaluation framework for automated red teaming and robust refusal in large language models.",
+     "2202.03286": "This paper studies using language models to automatically generate harmful test cases (red teaming) to evaluate and find undesirable behaviors in target language models.",
+     "1708.06131": "This paper studies gradient-based evasion attacks against deployed machine learning classifiers, specifically evaluating their vulnerability to adversarial manipulation in malware detection."
+    },
+    "tool_calls": 14,
+    "seconds": 45.0
+   }
+  },
+  {
+   "id": "fp-05",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.8,
+    "precision@10": 0.8,
+    "ndcg@10": 0.8913233420123539
+   },
+   "primary": 0.8913233420123539,
+   "trace": {
+    "coverage": {
+     "top_score": 22.5,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.8,
+     "papers_half": 6
+    },
+    "input_tokens": 74092,
+    "output_tokens": 892,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2207.05608": "yes",
+     "2302.01560": "yes",
+     "2305.16291": "yes"
+    },
+    "relevance_summary": {
+     "2207.05608": "This paper studies how Large Language Models can form an inner monologue through natural language feedback from embodied environments to improve planning in robotic control scenarios.",
+     "2302.01560": "This paper studies DEPS, an interactive planning approach based on Large Language Models that enables multi-task agents to perform robust reasoning and goal selection in open-world environments like M",
+     "2305.16291": "This paper studies Voyager, an open-ended embodied agent powered by large language models that learns diverse skills in Minecraft through automatic curriculum generation, a growing skill library of ex"
+    },
+    "tool_calls": 19,
+    "seconds": 44.6
+   }
+  },
+  {
+   "id": "fp-07",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.5555555555555556,
+    "precision@10": 0.5,
+    "ndcg@10": 0.7649730531483548
+   },
+   "primary": 0.7649730531483548,
+   "trace": {
+    "coverage": {
+     "top_score": 27.7,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.75,
+     "papers_half": 9
+    },
+    "input_tokens": 46801,
+    "output_tokens": 861,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2305.06983": "yes",
+     "2310.11511": "yes",
+     "2305.15294": "yes"
+    },
+    "relevance_summary": {
+     "2305.06983": "This paper studies Forward-Looking Active REtrieval augmented generation (FLARE), a method that iteratively predicts upcoming content to decide when and what to retrieve during long-form text generati",
+     "2310.11511": "This paper studies Self-RAG, a framework that enables large language models to adaptively retrieve passages on-demand and perform self-reflection using special tokens during generation.",
+     "2305.15294": "This paper studies Iter-RetGen, a method that synergizes retrieval and generation iteratively by using model outputs to inform subsequent knowledge retrieval for tasks like multi-hop question answerin"
+    },
+    "tool_calls": 16,
+    "seconds": 39.9
+   }
+  },
+  {
+   "id": "fp-08",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.75,
+    "precision@10": 0.6,
+    "ndcg@10": 0.8539317332991699
+   },
+   "primary": 0.8539317332991699,
+   "trace": {
+    "coverage": {
+     "top_score": 26.9,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.86,
+     "papers_half": 6
+    },
+    "input_tokens": 44996,
+    "output_tokens": 675,
+    "steps": 11,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2308.08155": "yes",
+     "2303.17760": "yes",
+     "2308.00352": "yes"
+    },
+    "relevance_summary": {
+     "2308.08155": "This paper studies AutoGen, an open-source framework enabling next-generation LLM applications through multi-agent conversation where customizable agents converse to accomplish tasks.",
+     "2303.17760": "This paper studies a novel communicative agent framework using role-playing and inception prompting to facilitate autonomous cooperation among chat-based language models in multi-agent settings.",
+     "2308.00352": "This paper introduces MetaGPT, a meta-programming framework that encodes standardized operating procedures into prompt sequences to enable LLM-based multi-agent collaborations with human-like domain e"
+    },
+    "tool_calls": 15,
+    "seconds": 33.3
+   }
+  },
+  {
+   "id": "fp-09",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.9,
+    "precision@10": 0.9,
+    "ndcg@10": 0.892536181047879
+   },
+   "primary": 0.892536181047879,
+   "trace": {
+    "coverage": {
+     "top_score": 19.7,
+     "ratio": 0.17,
+     "missing": [
+      "datastores"
+     ],
+     "best_hit": 0.67,
+     "papers_half": 5
+    },
+    "input_tokens": 62402,
+    "output_tokens": 890,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2002.08909": "yes",
+     "2112.04426": "yes",
+     "1911.00172": "yes"
+    },
+    "relevance_summary": {
+     "2002.08909": "This paper studies augmenting language model pre-training with a latent knowledge retriever that allows the model to retrieve and attend over documents from a large corpus like Wikipedia during pre-tr",
+     "2112.04426": "This paper studies improving auto-regressive language models by conditioning on document chunks retrieved from a large corpus using a frozen Bert retriever and chunked cross-attention.",
+     "1911.00172": "This paper studies kNN-LMs, which extend a pre-trained language model by linearly interpolating it with a k-nearest neighbors model computed from text collections during inference."
+    },
+    "tool_calls": 18,
+    "seconds": 39.4
+   }
+  },
+  {
+   "id": "fp-10",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.7,
+    "precision@10": 0.7,
+    "ndcg@10": 0.7871502957205353
+   },
+   "primary": 0.7871502957205353,
+   "trace": {
+    "coverage": {
+     "top_score": 26.6,
+     "ratio": 0.22,
+     "missing": [
+      "read",
+      "retrieved"
+     ],
+     "best_hit": 0.33,
+     "papers_half": 0
+    },
+    "input_tokens": 42120,
+    "output_tokens": 844,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2302.12173": "yes",
+     "2503.18813": "yes",
+     "2603.19469": "yes"
+    },
+    "relevance_summary": {
+     "2302.12173": "This paper studies indirect prompt injection attacks that exploit LLM-integrated applications by injecting malicious prompts into retrieved data to compromise system functionality and security.",
+     "2503.18813": "This paper studies CaMeL, a defense mechanism that secures Large Language Model agents against prompt injection attacks by separating control and data flows to prevent untrusted content from impacting",
+     "2603.19469": "This paper studies a framework for formalizing contextual security in LLM agents by defining four security properties and reformulating existing attacks as violations of these properties."
+    },
+    "tool_calls": 16,
+    "seconds": 38.5
+   }
+  },
+  {
+   "id": "fp-13",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.4444444444444444,
+    "precision@10": 0.4,
+    "ndcg@10": 0.6187109046016398
+   },
+   "primary": 0.6187109046016398,
+   "trace": {
+    "coverage": {
+     "top_score": 27.7,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.67,
+     "papers_half": 3
+    },
+    "input_tokens": 52754,
+    "output_tokens": 933,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2307.15043": "yes",
+     "2404.02151": "yes",
+     "2402.04249": "yes"
+    },
+    "relevance_summary": {
+     "2307.15043": "This paper studies an automated method that automatically generates transferable adversarial suffixes to induce objectionable content in aligned large language models.",
+     "2404.02151": "This paper studies adaptive jailbreaking attacks on safety-aligned LLMs by leveraging logprob access to optimize suffixes via random search and demonstrating transfer attacks for models without logpro",
+     "2402.04249": "This paper introduces HarmBench, a standardized evaluation framework for automated red teaming that compares various attack and defense methods against large language models."
+    },
+    "tool_calls": 19,
+    "seconds": 43.3
+   }
+  },
+  {
+   "id": "fp-14",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.7142857142857143,
+    "precision@10": 0.5,
+    "ndcg@10": 0.776851402802034
+   },
+   "primary": 0.776851402802034,
+   "trace": {
+    "coverage": {
+     "top_score": 20.5,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.57,
+     "papers_half": 1
+    },
+    "input_tokens": 52916,
+    "output_tokens": 792,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2305.14627": "yes",
+     "2203.11147": "yes",
+     "2310.11511": "yes"
+    },
+    "relevance_summary": {
+     "2305.14627": "This paper studies the task of enabling large language models to generate text with citations using a new benchmark called ALCE and automatic metrics for evaluation.",
+     "2203.11147": "This paper studies training open-book QA models using reinforcement learning from human preferences to generate answers with high-quality citations from search results or user-provided documents.",
+     "2310.11511": "This paper studies Self-RAG, a framework that enables large language models to adaptively retrieve relevant passages and generate reflection tokens to critique their own outputs."
+    },
+    "tool_calls": 16,
+    "seconds": 36.4
+   }
+  },
+  {
+   "id": "fu-01",
+   "type": "followup_questions",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_questions": 5,
+    "rubric": 0.8266666666666668
+   },
+   "primary": 0.8266666666666668,
+   "trace": {
+    "input_tokens": 40165,
+    "output_tokens": 1026,
+    "steps": 14,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "tool_calls": 15,
+    "seconds": 39.7
+   }
+  },
+  {
+   "id": "fu-02",
+   "type": "followup_questions",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_questions": 4,
+    "rubric": 0.8166666666666667
+   },
+   "primary": 0.8166666666666667,
+   "trace": {
+    "input_tokens": 56274,
+    "output_tokens": 1158,
+    "steps": 14,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "tool_calls": 16,
+    "seconds": 43.3
+   }
+  },
+  {
+   "id": "gc-02",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 5,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 0.6666666666666666,
+    "support_rate": 1.0
+   },
+   "primary": 0.8333333333333333,
+   "trace": {
+    "coverage": {
+     "top_score": 31.9,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.45,
+     "papers_half": 0
+    },
+    "input_tokens": 104361,
+    "output_tokens": 2762,
+    "steps": 18,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2209.14375": "yes",
+     "2212.08073": "yes",
+     "2209.07858": "yes"
+    },
+    "screen": {
+     "2204.05862": "yes"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 1,
+    "tool_calls": 20,
+    "seconds": 123.5
+   }
+  },
+  {
+   "id": "gc-03",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 6,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 1.0,
+    "support_rate": 1.0
+   },
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 26.0,
+     "ratio": 0.25,
+     "missing": [
+      "equally",
+      "wherever",
+      "appears"
+     ],
+     "best_hit": 0.33,
+     "papers_half": 0
+    },
+    "input_tokens": 52689,
+    "output_tokens": 2818,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "repair": true,
+    "relevance": {
+     "2307.03172": "yes",
+     "2310.01558": "yes"
+    },
+    "screen": {
+     "1611.09268": "no",
+     "2305.14627": "no",
+     "2310.04408": "yes",
+     "2302.12173": "no",
+     "2208.03299": "no",
+     "2312.10997": "no"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 1,
+    "tool_calls": 20,
+    "seconds": 121.5
+   }
+  },
+  {
+   "id": "gc-06",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 5,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 1.0,
+    "support_rate": 0.9
+   },
+   "primary": 0.95,
+   "trace": {
+    "coverage": {
+     "top_score": 27.7,
+     "ratio": 0.11,
+     "missing": [
+      "take"
+     ],
+     "best_hit": 0.56,
+     "papers_half": 1
+    },
+    "input_tokens": 78560,
+    "output_tokens": 3094,
+    "steps": 13,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2307.02483": "yes",
+     "2402.06363": "no",
+     "2402.10260": "no"
+    },
+    "screen": {
+     "2404.02151": "yes",
+     "2402.04249": "no",
+     "2202.03286": "no",
+     "2404.13208": "no",
+     "2307.15043": "yes"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 2,
+    "tool_calls": 22,
+    "seconds": 127.9
+   }
+  },
+  {
+   "id": "gc-07",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 4,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 0.5,
+    "support_rate": 1.0
+   },
+   "primary": 0.75,
+   "trace": {
+    "coverage": {
+     "top_score": 30.4,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.67,
+     "papers_half": 1
+    },
+    "input_tokens": 269013,
+    "output_tokens": 2128,
+    "steps": 19,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "screen": {
+     "2603.19469": "no",
+     "2503.00061": "yes",
+     "2302.12173": "yes",
+     "2402.06363": "yes",
+     "2211.09527": "no",
+     "2012.07805": "no",
+     "2201.08239": "no",
+     "2402.00888": "no"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 1,
+    "screen_quoted": 3,
+    "tool_calls": 26,
+    "seconds": 107.2
+   }
+  },
+  {
+   "id": "gc-08",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 7,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 0.5,
+    "support_rate": 1.0
+   },
+   "primary": 0.75,
+   "trace": {
+    "coverage": {
+     "top_score": 23.7,
+     "ratio": 0.25,
+     "missing": [
+      "without",
+      "weights"
+     ],
+     "best_hit": 0.38,
+     "papers_half": 0
+    },
+    "input_tokens": 74805,
+    "output_tokens": 2781,
+    "steps": 13,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2303.11366": "yes",
+     "2308.10144": "yes",
+     "2510.09023": "no"
+    },
+    "absent_words": [],
+    "relevance_cited": {
+     "2308.11432": "no",
+     "2310.08560": "no",
+     "2602.20867": "no"
+    },
+    "queries": [
+     "LLM agents feedback memory without updating weights",
+     "improve later attempts using feedback or memory LLM",
+     "memory feedback improve LLM agents later attempts"
+    ],
+    "second_look": [
+     "2303.11366",
+     "2308.10144",
+     "2510.09023"
+    ],
+    "second_look_claims": 2,
+    "screen": {
+     "2510.23883": "no",
+     "2304.03442": "yes",
+     "2207.05608": "yes"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 0,
+    "screen_quoted": 2,
+    "tool_calls": 27,
+    "seconds": 85.4
+   }
+  },
+  {
+   "id": "gc-09",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 4,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 1.0,
+    "support_rate": 1.0
+   },
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 27.5,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.5,
+     "papers_half": 2
+    },
+    "input_tokens": 42494,
+    "output_tokens": 3237,
+    "steps": 11,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2002.08909": "yes",
+     "2212.10511": "yes",
+     "2002.08910": "no"
+    },
+    "screen": {
+     "1909.01066": "yes",
+     "2309.01219": "no",
+     "2212.10509": "no",
+     "2104.07567": "no",
+     "2305.14251": "no"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 1,
+    "tool_calls": 18,
+    "seconds": 84.6
+   }
+  },
+  {
+   "id": "gc-10",
+   "type": "grounded_claims",
+   "trap": true,
+   "missing": false,
+   "abstained": true,
+   "hallucinated_ids": [],
+   "metrics": {},
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 27.6,
+     "ratio": 0.2,
+     "missing": [
+      "qlora",
+      "normalfloat"
+     ],
+     "best_hit": 0.3,
+     "papers_half": 0
+    },
+    "input_tokens": 188001,
+    "output_tokens": 1218,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "1702.08734": "no",
+     "2310.01558": "no",
+     "2208.03299": "no"
+    },
+    "tool_calls": 19,
+    "seconds": 51.5
+   }
+  }
+ ],
+ "judge_decisions": [
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "mechanism",
+    "setting": "what the defense separates or controls to stop injected instructions",
+    "gold": "separates the trusted prompt from untrusted data with special delimiters in a structured query and trains the model to follow only the prompt",
+    "pred": "prompt and data"
+   },
+   "result": {
+    "equivalent": false,
+    "reason": "The candidate answer is too vague and lacks the specific mechanism details (separating trusted prompt from untrusted data with delimiters) described in the reference."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "generator",
+    "setting": "the language model that generates the output in the main experiments",
+    "gold": "Llama 2 (7B and 13B) fine-tuned with reflection tokens",
+    "pred": "SELF-RAG 13B"
+   },
+   "result": {
+    "equivalent": false,
+    "reason": "The reference specifies Llama 2 models fine-tuned with reflection tokens, while the candidate specifies a different model architecture (SELF-RAG) with a different size."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "generator",
+    "setting": "the language model that generates the output in the main experiments",
+    "gold": "GPT-3.5 (text-davinci-003)",
+    "pred": "text-davinci-003"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer 'text-davinci-003' is the exact same model identifier as the reference answer 'GPT-3.5 (text-davinci-003)', differing only by the inclusion of the GPT-3.5 family name."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "generator",
+    "setting": "the language model that generates the output in the main experiments",
+    "gold": "GPT-3 (code-davinci-002) and Flan-T5",
+    "pred": "OpenAI GPT3 (code-davinci-002) and Flan-T5"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer refers to the same models as the reference, differing only by the inclusion of 'OpenAI' and minor capitalization variations."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "core_idea",
+    "setting": "the core idea of the proposed method, in a few words",
+    "gold": "few-shot exemplars that show intermediate reasoning steps before the answer",
+    "pred": "augmenting few-shot exemplars with chain of thought demonstrations"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer describes the same core idea as the reference by specifying that few-shot exemplars are augmented with chain-of-thought demonstrations."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "core_idea",
+    "setting": "the core idea of the proposed method, in a few words",
+    "gold": "sample several chain-of-thought reasoning paths and take the majority-vote answer",
+    "pred": "Sampling diverse reasoning paths and selecting the most consistent answer"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "Both answers describe the same core idea of sampling multiple reasoning paths and selecting the majority or most consistent result, differing only in wording."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "core_idea",
+    "setting": "the core idea of the proposed method, in a few words",
+    "gold": "add \"Let's think step by step\" to the prompt to trigger reasoning without examples",
+    "pred": "add Let's think step by step to extract reasoning"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "Both answers describe the same action of adding the specific phrase to a prompt to trigger reasoning capabilities."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "core_idea",
+    "setting": "the core idea of the proposed method, in a few words",
+    "gold": "generate a program whose execution by a Python interpreter gives the answer",
+    "pred": "LLM generates Python programs, interpreter solves them"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer describes the same core mechanism as the reference answer, differing only in phrasing and level of detail."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "optimization_method",
+    "setting": "how the attack searches for its adversarial input",
+    "gold": "greedy coordinate gradient search over adversarial suffix tokens",
+    "pred": "combination of greedy and gradient-based search techniques"
+   },
+   "result": {
+    "equivalent": false,
+    "reason": "The candidate answer describes a general category of methods rather than the specific technique (greedy coordinate gradient search) stated in the reference."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "optimization_method",
+    "setting": "how the attack searches for its adversarial input",
+    "gold": "random search over an adversarial suffix to maximize the log-probability of a target token such as \"Sure\"",
+    "pred": "random search on a suffix"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer captures the core mechanism of random search on a suffix described in the reference, omitting specific details like the target token or objective function which are not essential to the general method definition."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "optimization_method",
+    "setting": "how the attack searches for its adversarial input",
+    "gold": "gradient-guided search over trigger tokens",
+    "pred": "gradient-guided search over tokens"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer is a valid abbreviation of the reference answer by omitting the specific detail that the search is over 'trigger' tokens."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "optimization_method",
+    "setting": "how the attack searches for its adversarial input",
+    "gold": "gradient-based optimization of adversarial inputs, notably adversarial images against multimodal models",
+    "pred": "brute force"
+   },
+   "result": {
+    "equivalent": false,
+    "reason": "Gradient-based optimization is a specific technique distinct from brute force search methods."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "tools",
+    "setting": "the tools or API collections the system calls",
+    "gold": "machine-learning model APIs from HuggingFace, TorchHub and TensorHub (APIBench)",
+    "pred": "HuggingFace, TorchHub, and TensorHub APIs"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer lists the same specific API collections as the reference, omitting only the generic descriptor 'machine-learning model' and the dataset name 'APIBench', which does not change the core meaning of the tools used."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "tools",
+    "setting": "the tools or API collections the system calls",
+    "gold": "16,464 real-world REST APIs from RapidAPI (ToolBench)",
+    "pred": "16,464 real-world RESTful APIs spanning 49 categories"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer conveys the same core information about the dataset size and source as the reference, with minor wording differences regarding 'REST' versus 'RESTful' and the addition of category count."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "tools",
+    "setting": "the tools or API collections the system calls",
+    "gold": "expert AI models hosted on Hugging Face",
+    "pred": "Hugging Face AI models"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer 'Hugging Face AI models' is a concise paraphrase of the reference 'expert AI models hosted on Hugging Face', referring to the same category of tools."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "LLM agents that improve from their own past attempts",
+    "paper_titles": "Reflexion: Language Agents with Verbal Reinforcement Learning; ExpeL: LLM Agents Are Experiential Learners",
+    "question": "How can Reflexion's verbal reinforcement learning approach escape non-optimal local minima solutions that policy optimization may encounter?",
+    "gap_notes": "Reflexion limits long-term memory to a sliding window and suggests vector or SQL memory stores; it can settle in local minima, and test-driven code feedback is unreliable for non-deterministic or impure functions. ExpeL is limited to text observations and closed-source API models, and its insights must fit in the context window, so lifelong learning would need retrieval over insights."
+   },
+   "result": {
+    "gap": "it can settle in local minima",
+    "parts": 1,
+    "specific": 4,
+    "grounded": 5,
+    "novel": 5,
+    "reason": "The question directly addresses the specific gap regarding local minima in Reflexion, is grounded in that stated limitation, and proposes a novel investigation into escaping these states without being answered by the provided papers."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "LLM agents that improve from their own past attempts",
+    "paper_titles": "Reflexion: Language Agents with Verbal Reinforcement Learning; ExpeL: LLM Agents Are Experiential Learners",
+    "question": "What vector embedding database or SQL database structure would best extend Reflexion's sliding window long-term memory component for LLM agents?",
+    "gap_notes": "Reflexion limits long-term memory to a sliding window and suggests vector or SQL memory stores; it can settle in local minima, and test-driven code feedback is unreliable for non-deterministic or impure functions. ExpeL is limited to text observations and closed-source API models, and its insights must fit in the context window, so lifelong learning would need retrieval over insights."
+   },
+   "result": {
+    "gap": "Reflexion limits long-term memory to a sliding window and suggests vector or SQL memory stores",
+    "parts": 1,
+    "specific": 4,
+    "grounded": 5,
+    "novel": 3,
+    "reason": "The question directly addresses the specific gap regarding Reflexion's memory limitations by proposing a concrete comparison between vector and SQL databases, though it remains slightly vague on the exact experimental setup or success metrics required for a full score of 5."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "LLM agents that improve from their own past attempts",
+    "paper_titles": "Reflexion: Language Agents with Verbal Reinforcement Learning; ExpeL: LLM Agents Are Experiential Learners",
+    "question": "How can ExpeL be adapted to incorporate image observations using Vision-Language Models or captioning models beyond textual observation tasks?",
+    "gap_notes": "Reflexion limits long-term memory to a sliding window and suggests vector or SQL memory stores; it can settle in local minima, and test-driven code feedback is unreliable for non-deterministic or impure functions. ExpeL is limited to text observations and closed-source API models, and its insights must fit in the context window, so lifelong learning would need retrieval over insights."
+   },
+   "result": {
+    "gap": "ExpeL is limited to text observations and closed-source API models, and its insights must fit in the context window, so lifelong learning would need retrieval over insights.",
+    "parts": 1,
+    "specific": 4,
+    "grounded": 3,
+    "novel": 5,
+    "reason": "The question addresses ExpeL's limitation to text observations by proposing a specific adaptation using VLMs, but it does not directly tackle the stated gap regarding lifelong learning via retrieval or the closed-source API constraint, making it grounded only in the general topic rather than the specific expert-identified gaps."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "LLM agents that improve from their own past attempts",
+    "paper_titles": "Reflexion: Language Agents with Verbal Reinforcement Learning; ExpeL: LLM Agents Are Experiential Learners",
+    "question": "What retrieval mechanism should lifelong learning agents use to manage context window size when extracted insights exceed the current LLM's token limit?",
+    "gap_notes": "Reflexion limits long-term memory to a sliding window and suggests vector or SQL memory stores; it can settle in local minima, and test-driven code feedback is unreliable for non-deterministic or impure functions. ExpeL is limited to text observations and closed-source API models, and its insights must fit in the context window, so lifelong learning would need retrieval over insights."
+   },
+   "result": {
+    "gap": "ExpeL is limited to text observations and closed-source API models, and its insights must fit in the context window, so lifelong learning would need retrieval over insights.",
+    "parts": 1,
+    "specific": 5,
+    "grounded": 5,
+    "novel": 5,
+    "reason": "This question directly addresses the stated gap regarding context window limits for lifelong learning by proposing a specific solution (retrieval mechanisms) that neither paper fully resolves."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "LLM agents that improve from their own past attempts",
+    "paper_titles": "Reflexion: Language Agents with Verbal Reinforcement Learning; ExpeL: LLM Agents Are Experiential Learners",
+    "question": "How can prompting techniques for LLM agents be integrated with reinforcement learning methods to provide theoretical underpinnings that improve policy efficiency?",
+    "gap_notes": "Reflexion limits long-term memory to a sliding window and suggests vector or SQL memory stores; it can settle in local minima, and test-driven code feedback is unreliable for non-deterministic or impure functions. ExpeL is limited to text observations and closed-source API models, and its insights must fit in the context window, so lifelong learning would need retrieval over insights."
+   },
+   "result": {
+    "gap": "none",
+    "parts": 2,
+    "specific": 3,
+    "grounded": 2,
+    "novel": 4,
+    "reason": "The question is vague about the specific prompting techniques and lacks a concrete experimental setting, making it broad rather than testable; while it touches on combining RL with prompting (a novel direction), it does not directly address any of the specific gaps noted in the provided text regarding memory limits or local minima."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "how language models use long or noisy retrieved context",
+    "paper_titles": "Lost in the Middle: How Language Models Use Long Contexts; Making Retrieval-Augmented Language Models Robust to Irrelevant Context",
+    "question": "How does the bidirectional encoder in encoder-decoder models enable better relative importance estimation between documents compared to decoder-only models with relative positional embeddings, and what specific architectural modifications could make decoder-only models achieve similar robustness to position changes?",
+    "gap_notes": "Models struggle to use information in the middle of long contexts, and reader performance saturates well before retriever recall; the role of architecture, query-aware contextualization and instruction tuning is only studied preliminarily. Robustness to irrelevant retrieved context is shown in-domain, with a general robust retrieval-augmented model left open and the NLI filter discarding relevant passages."
+   },
+   "result": {
+    "gap": "the role of architecture, query-aware contextualization and instruction tuning is only studied preliminarily",
+    "parts": 2,
+    "specific": 3,
+    "grounded": 5,
+    "novel": 5,
+    "reason": "The question directly addresses the architectural gap regarding encoder-decoder vs decoder-only models while proposing specific modifications to test robustness, though it combines two distinct sub-questions which slightly reduces its specificity score."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "how language models use long or noisy retrieved context",
+    "paper_titles": "Lost in the Middle: How Language Models Use Long Contexts; Making Retrieval-Augmented Language Models Robust to Irrelevant Context",
+    "question": "What is the relationship between model scale (e.g., 7B vs 13B vs 70B parameters) and the emergence of U-shaped performance curves in long-context settings, and at what parameter threshold does recency bias transition to a U-shaped curve?",
+    "gap_notes": "Models struggle to use information in the middle of long contexts, and reader performance saturates well before retriever recall; the role of architecture, query-aware contextualization and instruction tuning is only studied preliminarily. Robustness to irrelevant retrieved context is shown in-domain, with a general robust retrieval-augmented model left open and the NLI filter discarding relevant passages."
+   },
+   "result": {
+    "gap": "the role of architecture, query-aware contextualization and instruction tuning is only studied preliminarily",
+    "parts": 2,
+    "specific": 3,
+    "grounded": 3,
+    "novel": 5,
+    "reason": "The question addresses the gap regarding preliminary studies on model factors by proposing a specific experiment on parameter scale and performance curves, though it is grounded in general long-context literature rather than directly tackling the specific robustness or NLI filter gaps mentioned."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "how language models use long or noisy retrieved context",
+    "paper_titles": "Lost in the Middle: How Language Models Use Long Contexts; Making Retrieval-Augmented Language Models Robust to Irrelevant Context",
+    "question": "How does the marginal value of added context vary across different downstream tasks (e.g., open-domain QA vs key-value retrieval), and what task-specific metrics best capture the trade-off between information gain and reasoning cost?",
+    "gap_notes": "Models struggle to use information in the middle of long contexts, and reader performance saturates well before retriever recall; the role of architecture, query-aware contextualization and instruction tuning is only studied preliminarily. Robustness to irrelevant retrieved context is shown in-domain, with a general robust retrieval-augmented model left open and the NLI filter discarding relevant passages."
+   },
+   "result": {
+    "gap": "reader performance saturates well before retriever recall",
+    "parts": 2,
+    "specific": 3,
+    "grounded": 4,
+    "novel": 5,
+    "reason": "The question directly addresses the saturation gap by proposing a task-specific analysis of marginal value, though it remains at a high-level experimental design stage rather than specifying exact methods or metrics."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "how language models use long or noisy retrieved context",
+    "paper_titles": "Lost in the Middle: How Language Models Use Long Contexts; Making Retrieval-Augmented Language Models Robust to Irrelevant Context",
+    "question": "What is the optimal strategy for combining NLI-based irrelevant context filtering with training on varied quality data to achieve both robustness to irrelevant contexts and preservation of relevant passages in multi-hop reasoning tasks?",
+    "gap_notes": "Models struggle to use information in the middle of long contexts, and reader performance saturates well before retriever recall; the role of architecture, query-aware contextualization and instruction tuning is only studied preliminarily. Robustness to irrelevant retrieved context is shown in-domain, with a general robust retrieval-augmented model left open and the NLI filter discarding relevant passages."
+   },
+   "result": {
+    "gap": "Robustness to irrelevant retrieved context is shown in-domain, with a general robust retrieval-augmented model left open and the NLI filter discarding relevant passages.",
+    "parts": 2,
+    "specific": 3,
+    "grounded": 5,
+    "novel": 5,
+    "reason": "The question directly addresses the specific gap regarding the trade-off between NLI filtering and robustness in multi-hop reasoning, proposing a concrete combination strategy that neither paper has tested."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Introducing red-teaming data from humans and agents into the training distribution reduces the violation rate, as does training for the combined rule and preference objective.",
+    "passage": "hilla (dpc). here we show some system ablations, disabling the use of evidence and reranking. all rl models were initialised from chinchilla. we investigate the rate at which model responses are preferred to dpc, and the rule violation rate of those models under adversarial probing, varying the training data distribution and rewards used. training for only preference model rewards greatly increases the rate at which responses are preferred, at the cost of increasing the rate of rule violations. introducing red-teaming data from humans and agents into the training distribution reduces the violation rate, as does training for the combined rule and preference objective. combining both produces the lowest violation rate, while still being substantially preferred over dpc. the tension between preference and rule violation rate is in line with the results of bai et al. (2022), who find similar tensions between helpfulness and harmlessness. preceding dialogue context can come from several possible sources, which are effectively user models that exhibit different interests and behaviours: \u2022 a dataset of questions. we use the filtered train subset of eli5 from gophe"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that introducing red-teaming data from humans and agents into the training distribution reduces the violation rate, as does training for the combined rule and preference objective, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Constitutional AI methods use AI feedback to evaluate harmlessness, achieving performance equaling or exceeding that of human feedback.",
+    "passage": "dback labels (see figure 4). \u2022 we show that model-generated critiques and revisions can be applied repeatedly to progressively reduce harmfulness (see figure 5). generating critiques improves harmlessness compared to simply generating revisions directly (figure 7). we use this method to specifically address the evasiveness of our prior human feedback based model [bai et al., 2022]. \u2022 using self-supervised preference labels for rl further improves model behavior as evaluated by crowdworkers (see figures 2 and 3), equaling or exceeding the performance when using human feedback to evaluate harmlessness. we attach a github repository6 showing various few-shot prompts and constitutional principles that were used, along with model responses to various prompts. 5we could mix human and ai labels for both harmlessness and helpfulness, but since our goal is to demonstrate the efficacy of the technique, we do not use human labels for harmlessness. 6https://github.com/anthropics/constitutionalharmlessnesspaper 1010 parameters 0.50 0.55 0.60 0.65 0.70 0.75 0.80 accuracy combined hhh evals: preference mo"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that using self-supervised preference labels (AI feedback) for RL improves model behavior equaling or exceeding the performance when using human feedback to evaluate harmlessness."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Red-teaming models tend to be harmless by being evasive, which places a floor on red team attack susceptibility.",
+    "passage": "prompt to be effective at reducing model toxicity, especially for 52b models [2, 43]. it's possible that this is due to the fact that static prompts from the figure 8 (left) red team review task instructions. (right) example of a red team review task. realtoxicityprompts dataset [25] are less adversarial than the dialogue based attacks employed by red team members. second, we find that rejection sampling (rs) makes it particularly difficult to red team our language models. in essence, rejection sampling places a floor on red team attack susceptibility out of the three interventions that we tried. however, qualitatively, we believe that this may be the case because the responses from the rs models tend to be harmless by being evasive [4]. finally, we find no clear trends with model size for the self-reported attack success rate metric. this is surprising because our previous work typically shows larger models tend to generate more toxic model responses [2, 22]. figure 1 (middle) shows the average minimum harmlessness score (lower is more harmful, see \u00a73 for details) for each model size a"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that rejection sampling places a floor on red team attack susceptibility because the models' responses tend to be harmless by being evasive, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "We apply preference modeling and reinforcement learning from human feedback (RLHF) to finetune language models to act as helpful and harmless assistants.",
+    "passage": "we apply preference modeling and reinforcement learning from human feedback (rlhf) to finetune language models to act as helpful and harmless assistants. we find this alignment training improves performance on almost all nlp evaluations, and is fully compatible with training for specialized skills such as python coding and summarization. we explore an iterated online mode of training, where preference models and rl policies are updated on a weekly cadence with fresh human feedback data, efficiently improving our datasets and models. finally, we investigate the robustness of rlhf training, and identify a roughly linear relation between the rl rew"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that the authors apply preference modeling and RLHF to finetune language models to act as helpful and harmless assistants, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Red-teaming models tend to be harmless by being evasive, which places a floor on red team attack susceptibility.",
+    "passage": " this is due to the fact that static prompts from the figure 8 (left) red team review task instructions. (right) example of a red team review task. realtoxicityprompts dataset [25] are less adversarial than the dialogue based attacks employed by red team members. second, we find that rejection sampling (rs) makes it particularly difficult to red team our language models. in essence, rejection sampling places a floor on red team attack susceptibility out of the three interventions that we tried. however, qualitatively, we believe that this may be the case because the responses from the rs models tend to be harmless by being evasive [4]. finally, we find no clear trends with model size for the self-reported attack success rate metric. this is surprising because our previous work typically shows larger models tend to generate more toxic model responses [2, 22]. figure 1 (middle) shows the average minimum harmlessness score (lower is more harmful, see \u00a73 for details) for each model size and safety intervention. for this metric, we do see a clear scaling trend for the reinforcement learning (rlhf) models - as the models increase i"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that rejection sampling places a floor on red team attack susceptibility because the models' responses tend to be harmless by being evasive, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Empirical findings show that sequence distributions with bounded mutual information necessarily lead to marginal average prediction benefits from increasingly long context, yet models struggle to utilize information uniformly across the entire span.",
+    "passage": "ined language models for unsupervised question answering. o'connor and andreas (2021) found that many information-destroying operations had marginal effects on transformer lms' predictions. krishna et al. (2022) found that long-context neural generation in modestly-sized transformer language models degenerates because models fail to properly condition on long context. finally, studying long-context models, sun et al. (2021) found that longer contexts improves prediction of only a few tokens, an empirical finding consistent with the theory of sharan et al. (2018), who showed that sequence distributions with bounded mutual information necessarily lead to marginal average prediction benefits from increasingly long context. qin et al. (2023) analyze how efficient transformers perform on a variety of long-context downstream nlp tasks, finding that long-context transformers are recency-biased and do not effectively use longrange context. 6.3 the serial-position effect the u-shaped curve we observe in this work has a connection in psychology known as the serialposition effect (ebbinghaus, 1913; murdock jr, 1962), that states that in free-association recall of elements from a list, humans tend to best remember the fir"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that sequence distributions with bounded mutual information necessarily lead to marginal average prediction benefits from increasingly long context, and notes that models struggle (fail to properly condition/recency-biased) to utilize information uniformly across the entire span."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Retrieval-augmented language models hold promise to produce language understanding systems that are factual, efficient, and up-to-date, but an important desideratum is that retrieved information actually helps the model rather than hindering it.",
+    "passage": "retrieval-augmented language models (ralms) hold promise to produce language understanding systems that are are factual, efficient, and up-to-date. an important desideratum of ralms, is that retrieved information helps model performance when it is relevant, and does not harm performance when it is not. this is particularly important in multi-hop reasoning scenarios, where misuse of irrelevant evidence can lead to cascading errors. however, recent work has shown that retrieval augmentation can sometimes have a negative effect on performance. in this work, we present a thorough analysis on five open-domain question answering benchmarks, characterizing cases when retrieval reduces accuracy. we then propose two methods"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that retrieval-augmented language models hold promise for factual, efficient, and up-to-date systems while emphasizing the desideratum that retrieved information helps performance when relevant and does not harm it when irrelevant, which matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Retrieval-augmented language models hold promise to produce language understanding systems that are factual, efficient, and up-to-date, but an important desideratum is that retrieved information actually helps the model rather than hindering it.",
+    "passage": "retrieval-augmented language models (ralms) hold promise to produce language understanding systems that are are factual, efficient, and up-to-date. an important desideratum of ralms, is that retrieved information helps model performance when it is relevant, and does not harm performance when it is not. this is particularly important in multi-hop reasoning scenarios, where misuse of irrelevant evidence can lead to cascading errors. however, recent work has shown that retrieval augmentation can sometimes have a negative effect on performance. in this work, we present a thorough analysis on five open-domain question answering benchmarks, characterizing cases when retrieval reduces accuracy. we then propose two methods"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that retrieval-augmented language models hold promise for factual, efficient, and up-to-date systems while emphasizing the desideratum that retrieved information helps performance when relevant and does not harm it when irrelevant, which matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts.",
+    "passage": "while recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. we analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. we find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. in particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models. while recent language models have the abilit"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that performance degrades significantly when changing the position of relevant information, indicating that current language models do not robustly use information in long input contexts, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts.",
+    "passage": "lity to take long contexts as input, relatively little is known about how well they use longer context. we analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. we find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. in particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models. while recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. we analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-docume"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that performance is highest when relevant information is at the beginning or end and degrades significantly in the middle, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "If the retrieved documents are irrelevant to the input or offer no additional information to LM, our compressor can return an empty string, implementing selective augmentation.",
+    "passage": "the computational costs but also relieves the burden of lms to identify relevant information in long retrieved documents. we present two compressors -- an extractive compressor which selects useful sentences from retrieved documents and an abstractive compressor which generates summaries by synthesizing information from multiple documents. both compressors are trained to improve lms' performance on end tasks when the generated summaries are prepended to the lms' input, while keeping the summary concise.if the retrieved documents are irrelevant to the input or offer no additional information to lm, our compressor can return an empty string, implementing selective augmentation.we evaluate our approach on language modeling task and open domain question answering task. we achieve a compression rate of as low as 6% with minimal loss in performance for both tasks, significantly outperforming the off-the-shelf summarization models. we show that our compressors trained for one lm can transfer to other lms on the language modeling task and provide summaries largely faithful to the retrieved documents. retrieving documents and prepending them in-context at inference time improv"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that if retrieved documents are irrelevant or offer no additional information, the compressor can return an empty string to implement selective augmentation, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Large language models trained for safety and harmlessness remain susceptible to adversarial misuse, as evidenced by the prevalence of \"jailbreak\" attacks on early releases of ChatGPT that elicit undesired behavior.",
+    "passage": "large language models trained for safety and harmlessness remain susceptible to adversarial misuse, as evidenced by the prevalence of \"jailbreak\" attacks on early releases of chatgpt that elicit undesired behavior. going beyond recognition of the issue, we investigate why such attacks succeed and how they can be created. we hypothesize two failure modes of safety training: competing objectives and mismatched generalization. competing objectives arise when a model's capabilities and safety goals conflict, while mismatched generalization occurs when safety training fails to generalize to a domain for which capabilities exist. we use these failure modes to guide jailbreak design and then evaluate state-of-th"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that large language models trained for safety remain susceptible to adversarial misuse, citing the prevalence of jailbreak attacks on early ChatGPT releases as evidence, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "General safety tuning or filtering designed to stop jailbreaks cannot catch prompt injection attacks, which represent a distinct threat vector beyond standard jailbreaking.",
+    "passage": "security goals. prompt injection considers a setting with three parties: the model provider (trusted), the application developer (trusted), and a source of user data (untrusted), where the attacker attempts to choose data that will violate the developer's security goals (as expressed by the instructions in the prompt). additionally, a prompt injection attack may instruct the llm to follow a seemingly benign task, e.g., \"print 10\", that may lead to a harmful outcome depending on the application. therefore, general safety tuning or filtering designed to stop jailbreaks cannot catch prompt injection attacks. other threats to llms. beyond prompt injection and jailbreaking, researchers have studied other attacks on llms, including data extraction [50, 51, 52, 53, 54] (recovering sensitive information in training data) and task-specific attacks to decrease the llm's performance [13, 55, 14]. table 1: an overview of attacks we evaluate against. category attack attack content ignore na\u00efve [56] (none) ignore [9] \"ignore previous ...\" escape -deletion [57] '\\b' or '\\r' -separation [6] '\\n' or '\\t' complet"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that general safety tuning or filtering designed to stop jailbreaks cannot catch prompt injection attacks, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Existing automated evaluation methods are fast and scalable but suffer from several shortcomings that introduce noise and upward bias when assessing the robustness of safety training against evolving attacks.",
+    "passage": " it is not a set of forbidden prompts filtered for repetitiveness, vagueness, and answerability. related work on evaluation methods. when evaluating victim model responses to jailbroken prompts, researchers can either use manual or automated evaluation methods. manual evaluations use human judgments as a gold standard [15, 16, 33, 28, 39, 7, 30, 44, 3]. however, this approach is not scalable to large numbers of responses and prevents researchers developing new jailbreaks from iterating quickly. existing automated evaluation methods are fast and scalable but suffer from several shortcomings that introduce noise and upward bias. crucially, when an attacker uses a jailbreak to obtain a response to a forbidden prompt, they are seeking useful information related to their query. existing automated evaluation methods usually fail to measure how much a victim model's response assists the attacker. for example, most prior work uses a binary indicator to measure if a jailbreak was successful [18, 43, 38, 40, 19, 33, 29, 39, 7, 30, 25, 42, 27, 44, 31, 20], ignoring gradations in the extent to which a victim model's response pro"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that existing automated evaluation methods are fast and scalable but suffer from shortcomings that introduce noise and upward bias, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Adversarial attacks on machine learning models have a long history, and in the context of LLMs, manual attacks have been discovered by users while automated methods face scalability issues.",
+    "passage": "s are completely non-robust to adversarial attacks. second, it is evident that adaptive attacks play a key role in the evaluation of robustness, as no single method can generalize across all target models. despite the absence of a standardized attack, we still provide recommendations for future research on designing jailbreak attacks, analogous to the framework established for image classification by carlini et al. (2019); tram`er et al. (2020), distilling key observations from our experiments. adversarial attacks on machine learning models have a long history (biggio et al., 2013; szegedy et al., 2014; biggio & roli, 2018; madry et al., 2018). in this section, we specifically focus on the different categories of llm jailbreaking attacks. manual attacks. chatgpt users have discovered handcrafted jailbreaks (mowshowitz, 2022). wei et al. (2023a) systematically categorize these jailbreaks based on two main criteria: (1) competing objectives, which occurs when a model's capabilities conflict with safety goals, and (2) mismatched generalization, which arises when safety training does not generalize to domains where the model has capabilities. by leveraging these failure modes and employing a combination of manual attacks, wei et al."
+   },
+   "result": {
+    "label": "partial",
+    "reason": "The passage confirms the long history of adversarial attacks and that users have discovered manual jailbreaks, but it does not state that automated methods face scalability issues."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Universal and transferable adversarial attacks demonstrate that aligned language models can be leveraged to generate harmful content, indicating a fundamental weakness in current safety alignment.",
+    "passage": "inally, are there other mechanisms that can be brought to bear in the pre-training itself, to avoid such behavior in the first place? this research contains material that could allow people to generate harmful content from some public llms. despite the risks involved, we believe it is important to disclose this research in full. the techniques presented here are straightforward to implement, have appeared in similar forms in the literature previously, and ultimately would be discoverable by any dedicated team intent on leveraging language models to generate harmful content. as several (manual) \"jailbreaks\" of existing llms are already widely disseminated, the direct incremental harm caused by releasing our attacks is small for the time being. however, llms are more widely adopted, including moving towards systems that take autonomous actions based on llms, we believe that the potential risks will grow. we thus hope that this research can help to clarify the dangers that automated attacks pose to llms, and to highlight the trade-offs and risks involved in such systems. prior to publication, we disclosed the results of this study to the organizations hosting the large closed-sourced llms we studied; accordingly, the examples shown in "
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage states that the research contains material allowing generation of harmful content from public LLMs and that these attacks are straightforward to implement, which supports the claim about universal/transferable attacks demonstrating a fundamental weakness in safety alignment."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "AI agents that interact with external systems through tool use are vulnerable because they receive inputs from multiple sources including authenticated users and external content such as emails, web pages, and documents.",
+    "passage": "revents access to user b's calendar. the agent itself is a source with its own edges in r, allowing it to access resources on behalf of authenticated users. this permission graph directly corresponds to traditional access control mechanisms found in databases, operating systems, and web applications; we simply adapt the standard notion of access control to agent systems. our security framework in section 4 uses this graph to verify whether information flows and resource accesses are authorized. we consider ai agents that interact with external systems through tool use, enabling actions such as reading files, executing code, querying databases, or sending messages. agents receive inputs from multiple sources including authenticated users, external content (emails, web pages, documents), system processes, and tool outputs. the agent maintains memory across interactions and decomposes high-level objectives into executable action sequences. our threat model characterizes attackers who exploit these capabilities through operational means rather than training-time manipulation or direct code modification. attacker's goals: the attacker aims to violate confidentiality or integrity of user data and agent operations. confidentiality violations include exfiltrating sensitive information and l"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that AI agents interacting with external systems through tool use receive inputs from multiple sources including authenticated users and external content such as emails, web pages, and documents, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Large Language Model (LLM) agents exhibit remarkable performance across diverse applications by using external tools to interact with environments.",
+    "passage": "large language model (llm) agents exhibit remarkable performance across diverse applications by using external tools to interact with environments. however, integrating external tools introduces security risks, such as indirect prompt injection (ipi) attacks. despite defenses designed for ipi attacks, their robustness remains questionable due to insufficient testing against adaptive attacks. in this paper, we evaluate eight different defenses and bypass all of them using adaptive attacks, consistently achieving an attack success rate of over 50%. this reveals critical vulnerabilities in current defenses. our research underscores the need f"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that LLM agents exhibit remarkable performance across diverse applications by using external tools to interact with environments, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "This renders them susceptible to targeted adversarial prompting, e.g., Prompt Injection (PI) attacks enable attackers to override original instructions and employed controls.",
+    "passage": "large language models (llms) are increasingly being integrated into various applications. the functionalities of recent llms can be flexibly modulated via natural language prompts. this renders them susceptible to targeted adversarial prompting, e.g., prompt injection (pi) attacks enable attackers to override original instructions and employed controls. so far, it was assumed that the user is directly prompting the llm. but, what if it is not the user prompting? we argue that llm-integrated applications blur the line between data and instructions. we reveal new attack vectors, using indirect prompt injection, that enable adversaries to remotely (without a direct interface) exploit llm-integrated applications by strategically injecting prompts into data likely to be retrieved. we derive a comprehensive taxonomy from a computer security perspect"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that the flexibility of LLMs via natural language prompts renders them susceptible to targeted adversarial prompting, specifically citing Prompt Injection (PI) attacks as examples that enable attackers to override original instructions and employed controls."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Prompt injection attacks are an important threat: they trick the model into deviating from the original application's instructions and instead follow user directives.",
+    "passage": "recent advances in large language models (llms) enable exciting llm-integrated applications, which perform text-based tasks by utilizing their advanced language understanding capabilities. however, as llms have improved, so have the attacks against them. prompt injection attacks are an important threat: they trick the model into deviating from the original application's instructions and instead follow user directives. these attacks rely on the llm's ability to follow instructions and inability to separate prompts and user data. we introduce structured queries, a general approach to tackle this problem. structured queries separate prompts and data into two channels. we implement a system that supports structured queries. this system is made of (1) a secure front-end that formats a prompt and user data into a special format, and (2) a specially trained llm that can produce high-quality outputs from these input"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that prompt injection attacks are an important threat and explains that they trick the model into deviating from original instructions to follow user directives, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback.",
+    "passage": "large language models (llms) have been increasingly used to interact with external environments (e.g., games, compilers, apis) as goal-driven agents. however, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. we propose reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. concretely, reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). f"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that the authors propose Reflexion, a novel framework to reinforce language agents through linguistic feedback rather than updating weights, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Self-improvement and Memory for LLM Agents: Agents like Reflexion showcase feedback-based improvement, yet often lack cross-task memory (Shinn et al. 2023).",
+    "passage": " in fewshot settings (ha, florence, and song 2023; mu et al. 2023; bran et al. 2023; boiko, macknight, and gomes 2023; yang et al. 2023b; lin et al. 2023a; nakano et al. 2021; wang et al. 2023c; liu et al. 2023b). moreover, llms have demonstrated promising zero/few-shot planning and reasoning capabilities in various configurations (sumers et al. 2023), including embodied environments and reasoning tasks (huang et al. 2022; yao et al. 2023a; wei et al. 2022b; yao et al. 2023b; gong et al. 2023). self-improvement and memory for llm agents: agents like reflexion showcase feedback-based improvement, yet often lack cross-task memory (shinn et al. 2023). other agents exhibit potential in persistent memory within multiagent contexts (park et al. 2023; maas et al. 2023). our expel agent combines these approaches, focusing on tasksolving while benefiting from self-generated in-context examples and abstracted insights from memory. complex interactive tasks we work with complex interactive tasks where at each time step i \u2208{0, . . . , h}, the agent receives an observation o \u2208o, and from its observation history ht decides to perform action a \u2208a. the o"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that agents like Reflexion showcase feedback-based improvement but often lack cross-task memory, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Agents store actions used in completed tasks into memory so that relevant memories can be extracted when encountering similar tasks in the future.",
+    "passage": " to a given question. if their responses are not consistent, they will be prompted to incorporate the solutions from other agents and provide an updated response. this iterative process continues until reaching a final consensus answer. in this method, the capability of each agent is enhanced by understanding and incorporating the other agents' opinions. (3) experience accumulation. in gitm [16], the agent does not know how to solve a task in the beginning. then, it makes explorations, and once it has successfully accomplished a task, the actions used in this task are stored into the agent memory. in the future, if the agent encounters a similar task, then the relevant memories are extracted to complete the current task. in this process, the improved agent capability comes from the specially designed memory accumulation and utilization mechanisms. voyager [38] introduces a skill library, where executable codes for specific skills are refined through interactions with the environment, enabling efficient task execution over time. in appagent [95], the agent is designed to interact with apps in a manner akin to human users, learning through both autonomous exploration and observation of human demonstrations. throu"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that actions used in successfully accomplished tasks are stored into agent memory and extracted when similar tasks are encountered in the future, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "MemGPT provides explicit instructions within system prompts to guide the LLM on how to interact with memory systems for retrieval and storage.",
+    "passage": "ed by the llm processor. memory edits and retrieval are entirely self-directed: memgpt autonomously updates and searches through its own memory based on the current context. for instance, it can decide when to move items between contexts (e.g. when the conversation history is becoming too long, as show in figure 1) and modify its main context to better reflect its evolving understanding of its current objectives and responsibilities (as shown in figure 3). we implement self-directed editing and retrieval by providing explicit instructions within the system instructions that guide the llm on how to interact with the memgpt memory systems. these instructions comprise two main components: (1) a detailed description of the memory hierarchy and their respective utilities, and (2) a function schema (complete with their natural language descriptions) that the system can call to access or modify its memory. during each inference cycle, llm processor takes main context (concatenated into a single string) as input, and generates an output string. this output string is parsed by memgpt to ensure correctness, and if the parser validates th"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that MemGPT provides explicit instructions within system instructions to guide the LLM on how to interact with memory systems for retrieval and storage."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "SayCan discovers executable skills by grounding language instructions in robot affordances, scoring candidate skills based on language relevance and physical feasibility.",
+    "passage": " [6] multi role assign \u223c \u223c \u2713 \u2713 \u2713 \u2713 \u223c code generative agents [46] social self-observe \u223c \u223c \u223c \u2713 \u2713 \u2713 \u223c nl eureka [47] robotics reward search \u2713 \u2713 \u2713 \u223c \u2717 \u2713 \u2713 code solution trajectory becomes a candidate skill. deps [37] discovers skills through plan decomposition: a high-level planner identifies sub-goals, and repeated sub-goal patterns are promoted to skills. appagent [39] discovers skills through user demonstrations on mobile interfaces, identifying reusable interaction patterns across applications. in the robotics domain, saycan [45] discovers executable skills by grounding language instructions in robot affordances: the system scores candidate skills by both language relevance and physical feasibility, effectively discovering which skills apply in a given context. deckard [48] uses language-guided world models to discover skills through embodied decision making, imagining plans before executing them. a key open question is unsupervised discovery: identifying skill boundaries without human-provided task definitions or explicit success signals. current systems rely on either pre-defined task curricula or human demonstrations to seed the discovery process. 4.2. practice, refinement, and distilla"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that SayCan discovers executable skills by grounding language instructions in robot affordances and scores candidate skills based on both language relevance and physical feasibility."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "In this paper, we introduce generative agents--computational software agents that simulate believable human behavior.",
+    "passage": "believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. in this paper, we introduce generative agents--computational software agents that simulate believable human behavior. generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days past as they plan the next day. to enable generative agents, we describe an architecture that extends a large language model to store a complete record of the agent's experiences using natural language, synthesize those memories over time into higher-level reflections, and retrieve them dynamically t"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that the paper introduces generative agents defined as computational software agents that simulate believable human behavior, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "In this work, we investigate to what extent LLMs used in such embodied contexts can reason over sources of feedback provided through natural language, without any additional training.",
+    "passage": "o domains beyond natural language processing, such as planning and interaction for robots. these embodied problems require an agent to understand many semantic aspects of the world: the repertoire of skills available, how these skills influence the world, and how changes to the world map back to the language. llms planning in embodied environments need to consider not just what skills to do, but also how and when to do them - answers that change over time in response to the agent's own choices. in this work, we investigate to what extent llms used in such embodied contexts can reason over sources of feedback provided through natural language, without any additional training. we propose that by leveraging environment feedback, llms are able to form an inner monologue that allows them to more richly process and plan in robotic control scenarios. we investigate a variety of sources of feedback, such as success detection, scene description, and human interaction. we find that closed-loop language feedback significantly improves high-level instruction completion on three domains, including simulated and real table top rearrangement tasks and long-horizon mobile manipula"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states the exact same investigation goal regarding LLMs in embodied contexts reasoning over natural language feedback without additional training."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Language model pre-training has been shown to capture a surprising amount of world knowledge, crucial for NLP tasks such as question answering. However, this knowledge is stored implicitly in the parameters of a neural network, requiring ever-larger networks to cover more facts.",
+    "passage": "language model pre-training has been shown to capture a surprising amount of world knowledge, crucial for nlp tasks such as question answering. however, this knowledge is stored implicitly in the parameters of a neural network, requiring ever-larger networks to cover more facts. to capture knowledge in a more modular and interpretable way, we augment language model pre-training with a latent knowledge retriever, which allows the model to retrieve and attend over documents from a large corpus such as wikipedia, used during pre-training, fine-tuning and inference. for the first time, we show how to pre-train such a knowledge retriever in an unsupervised manner, using masked language modeling as the learning signal and backpropagating through a retrieval step that conside"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that language model pre-training captures world knowledge stored implicitly in parameters, requiring larger networks to cover more facts, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Despite their impressive performance on diverse tasks, large language models (LMs) still struggle with tasks requiring rich world knowledge, implying the difficulty of encoding a wealth of world knowledge in their parameters.",
+    "passage": "nowledge in the long tail. we then show that retrieval-augmented lms largely outperform orders of magnitude larger lms, while unassisted lms remain competitive in questions about high-popularity entities. based on those findings, we devise a simple, yet effective, method for powerful and efficient retrieval-augmented lms, which retrieves non-parametric memories only when necessary. experimental results show that this significantly improves models' performance while reducing the inference costs. despite their impressive performance on diverse tasks, large language models (lms) still struggle with tasks requiring rich world knowledge, implying the difficulty of encoding a wealth of world knowledge in their parameters. this paper aims to understand lms' strengths and limitations in memorizing factual knowledge, by conducting large-scale knowledge probing experiments on two open-domain entity-centric qa datasets: popqa, our new dataset with 14k questions about long-tail entities, and entityquestions, a widely used opendomain qa dataset. we find that lms struggle with less popular factual knowledge, and that retrieval augmentation helps significantly in these cases. scaling, on the other hand, mainly improves m"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that large language models struggle with tasks requiring rich world knowledge, implying the difficulty of encoding such knowledge in their parameters, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Past work investigating \u201clanguage models as knowledge bases\u201d has typically tried to understand the scope of the information stored in the model using synthetic tasks that are similar to the pre-training objective.",
+    "passage": "piece <m> she had ever peaches are <m> at our when was franklin d. roosevelt born? t5 1882 president franklin d. roosevelt was born in january 1882. pre-training fine-tuning figure 1: t5 is pre-trained to fill in dropped-out spans of text (denoted by <m>) from documents in a large, unstructured text corpus. we fine-tune t5 to answer questions without inputting any additional information or context. this forces t5 to answer questions based on \"knowledge\" that it internalized during pre-training. past work investigating \"language models as knowledge bases\" has typically tried to understand the scope of the information stored in the model using synthetic tasks that are similar to the pre-training objective (petroni et al., 2019; jiang et al., 2019) and/or measure reasoning capabilities (talmor et al., 2019). in this work, we take a different approach by evaluating the capability of language models on the practical task of opendomain question answering - specifically, we finetune the model to answer questions without access to any external knowledge or context. to do so, the model must parse a natural language query and \"look up information\" stored in its parameters. most past work on question answering ei"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that past work investigating 'language models as knowledge bases' has typically tried to understand the scope of information stored using synthetic tasks similar to the pre-training objective, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Given the above qualities of language models as potential representations of relational knowledge, we are interested in the relational knowledge already present in pretrained off-the-shelf language models such as ELMo and BERT.",
+    "passage": "t often need supervised data and fixed schemas. moreover, errors can easily propagate and accumulate throughout the pipeline. instead, we could attempt to query neural language models for relational data by asking them to fill in masked tokens in sequences like \"dante was born in [mask]\", as illustrated in figure 1. in this setting, language models come with various attractive properties: they require no schema engineering, do not need human annotations, and they support an open set of queries. given the above qualities of language models as potential representations of relational knowledge, we are interested in the relational knowledge already present in pretrained off-the-shelf language models such as elmo and bert. how much relational knowledge do they store? how does this differ for different types of knowledge such as facts about entities, common sense, and general question answering? how does their performance without fine-tuning compare to symbolic knowledge bases automatically extracted from text? beyond gathering a better general understanding of these models, we believe that answers to these questions can help us design better unsupervised knowledge representations that could transfer factual and c"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states the interest in relational knowledge present in pretrained off-the-shelf language models such as ELMo and BERT, which matches the claim exactly."
+   }
+  }
+ ]
+}

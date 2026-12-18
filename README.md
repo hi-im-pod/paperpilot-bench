@@ -26,6 +26,7 @@ Scores on the test splits. Each task type's primary metric is described under [M
 | B0: Claude Opus 5.5, titles only, no tools | 0.98 | 0.89 | 0.78 | 1.00 | 0.83 | 1.00 | 0.91 |
 | Astra: gpt-6-astra (high), Codex CLI, with the corpus tools* | 0.67 | 0.78 | 1.00 | 0.76 | 0.86 | 1.00 | 0.85 |
 | Claude Haiku 5.5 with the corpus tools | 0.62 | 0.83 | 0.73 | 0.72 | 0.96 | 1.00 | 0.81 |
+| Agent101: qwen3.5:9b on Ollama, code-led pipeline, with the corpus tools† | 0.80 | 0.71 | 1.00 | 0.88 | 0.82 | 1.00 | 0.87 |
 
 **Hard track** (15 test items, 95 papers)
 
@@ -35,8 +36,11 @@ Scores on the test splits. Each task type's primary metric is described under [M
 | B0: Claude Opus 5.5, titles only, no tools | 0.96 | 0.23 | 0.00 | 0.50 | 0.80 | 1.00 | 0.58 |
 | Astra: gpt-6-astra (high), Codex CLI, with the corpus tools* | 0.72 | 0.84 | 1.00 | 0.66 | 0.00 | 1.00 | 0.70 |
 | Claude Haiku 5.5 with the corpus tools | 0.68 | 0.97 | 1.00 | 0.77 | 0.92 | 1.00 | 0.89 |
+| Agent101: qwen3.5:9b on Ollama, code-led pipeline, with the corpus tools† | 0.92 | 0.61 | 1.00 | 0.99 | 0.89 | 1.00 | 0.90 |
 
 \* An external run with a strict runner that scored an item 0 when its first tool call was malformed: 4 of 30 main items and 3 of 15 hard items, including the hard track's only follow-up item. Its other scores are on the items it answered plus those zeros. Details in `baselines/runs/astra/`.
+
+† An agent team's run on its own server, scored there with the same judge build and checked by us on 2026-12-18: rescoring its predictions reproduced every score. It differs from the Claude rows in two ways. The console set no tool budget, and 21 of 30 main items and 11 of 15 hard items used more than 15 calls (27 at most). The team also ran both test splits while developing the agent. Details in `baselines/runs/agent101/`.
 
 What the numbers show:
 
@@ -44,9 +48,10 @@ What the numbers show:
 - **The hard track separates reading from recall.** Without tools, Claude's table accuracy fell from 0.94 to 0.23 and citation F1 from 1.00 to 0.00. Astra, also with tools, kept 0.84 and 1.00 there; much of its lower macro comes from the items its runner zeroed, which include the only follow-up item.
 - **A smaller model with tools scores below a frontier model without them on the main track.** Haiku 5.5, run the same way as B1 (2026-11-16), scored 0.81 there against 0.91 for titles-only Opus. Most of the gap is find papers (0.62), where Haiku averaged under 2 tool calls per item and ranked from search snippets, and main-track citations (0.73), where long reference lists used up its budget. On the hard track it scored 0.89, with 1.00 on its one citation item.
 - **Find papers and follow-up questions discriminate weakly.** Titles are enough to rank papers on a topic. Follow-up scores fell from about 0.97 to 0.80 to 0.87 under the stricter rubric v2, but with 1 or 2 items per split the differences between agents are within noise. Treat those two columns as sanity checks.
-- **Small local models are far from the ceiling.** `qwen3.5:9b` as the B1 agent scored a macro average of 0.22 on main-track dev (10 items), with 10% of items citing an ID outside the corpus. Two of its items failed when the agent crashed on a tool error, a bug since fixed. Local models haven't been run on the test splits yet.
+- **Small local models are far from the ceiling.** `qwen3.5:9b` as the B1 agent scored a macro average of 0.22 on main-track dev (10 items), with 10% of items citing an ID outside the corpus. Two of its items failed when the agent crashed on a tool error, a bug since fixed. The B1 baseline hasn't been run with a local model on the test splits yet.
+- **The same 9B model scores near the hosted agents when code does the retrieval and the checking.** Agent101's `qwen3.5:9b` agent scored 0.87 on the main track and 0.90 on the hard track, and 0.91 on main-track dev where the B1 prompt got 0.22. Its code runs the first searches, matches reference lists for citations, and checks every quote and number against what the tools returned before answering; the model reads and judges. Tables are its weak spot (0.71 and 0.61). Read the comparison with the Claude rows loosely, for the reasons in the note under the tables.
 
-The Claude baselines ran as blind Claude Code subagents in a workspace that held only the corpus tools and the tasks (see [Using a coding agent](#using-a-coding-agent-instead-of-an-api)). The Astra run came from outside the team: Codex CLI in the same kind of workspace, with its own stricter runner. `baselines/runs/astra/` has its manifest, checksums, and compliance audit. The Qwen run used `examples/http_agent.py` through the console, with Ollama on one RTX 5070 Ti (12 GB). Raw predictions and per-item scores are in `baselines/runs/`.
+The Claude baselines ran as blind Claude Code subagents in a workspace that held only the corpus tools and the tasks (see [Using a coding agent](#using-a-coding-agent-instead-of-an-api)). The Astra run came from outside the team: Codex CLI in the same kind of workspace, with its own stricter runner. `baselines/runs/astra/` has its manifest, checksums, and compliance audit. The Agent101 run came from an agent team in the class: their own HTTP agent, run through the console on an A100 server. `baselines/runs/agent101/` records what we checked and how. The Qwen run used `examples/http_agent.py` through the console, with Ollama on one RTX 5070 Ti (12 GB). Raw predictions and per-item scores are in `baselines/runs/`.
 
 ## Quick start
 
@@ -280,9 +285,9 @@ A teammate also labeled 30 of the judge's real decisions on baseline outputs, bl
 
 ## Leaderboard and label review
 
-![The leaderboard with the official baseline rows](docs/img/leaderboard.png)
+![The leaderboard with the official rows and Agent101's dev runs](docs/img/leaderboard.png)
 
-The [leaderboard](https://claude.ai/artifact/WDm8vrjf8kRVfsn4QVM8q8) is a claude.ai page. Official rows are test results scored by the benchmark team. To self-report a dev run, choose **Copy leaderboard entry** in the console and paste it into the page's form.
+The [leaderboard](https://claude.ai/artifact/WDm8vrjf8kRVfsn4QVM8q8) is a claude.ai page. Official rows are test results scored by the benchmark team. To self-report a dev run, choose **Copy leaderboard entry** in the console and paste it into the page's form. Posting needs an invite: ask the benchmark team to add your claude.ai email as a Contributor. Opened from the public link, the page is view-only even when you're signed in.
 
 The [label review page](https://claude.ai/artifact/1SKtkn7kN5JwLseD135KNq) is where teammates second-check a sample of gold labels and judge decisions. `build/apply_reviews.py` folds their verdicts back into `docs/judge_validation.csv` and the gold drafts; `docs/RESUME.md` has the steps.
 
@@ -317,6 +322,8 @@ The tests use a three-paper fixture corpus in `tests/fixtures/`, so they need ne
 The design is in `docs/plan.md`, and `docs/RESUME.md` tracks status.
 
 **Status (2026-11-12).** Phase 2 is complete: both tracks are frozen and labeled, a teammate has second-checked the gold sample and 30 judge decisions, and the leaderboard has official rows for B1, B0, and Astra on both tracks. Still open:
+
+**Update (2026-12-18).** Agent101's test runs were verified and added as official rows on both tracks, and its dev runs are on the leaderboard.
 
 - A person still needs to check the expected labels in `scoring/judge_eval_cases.jsonl`, which are Claude's drafts.
 - Local models haven't been run on the test splits.

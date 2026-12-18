@@ -1,0 +1,230 @@
+{
+ "official": [
+  {
+   "split": "test",
+   "agent": "Claude Opus 5.5, Claude Code subagents with corpus tools (B1)",
+   "per_type": {
+    "find_papers": 0.9603,
+    "comparison_table": 0.9833,
+    "citation_links": 0.9957,
+    "grounded_claims": 0.9167,
+    "followup_questions": 0.84,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.9493,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-09",
+   "corpus_sha256": "2f1b5a2f8a4cc589",
+   "note": "Baseline: blind subagents, one per task type, 15 tool calls per item",
+   "team": "Benchmark team"
+  },
+  {
+   "split": "test",
+   "agent": "Claude Opus 5.5, titles only, no tools (B0)",
+   "per_type": {
+    "find_papers": 0.9765,
+    "comparison_table": 0.8944,
+    "citation_links": 0.7789,
+    "grounded_claims": 1.0,
+    "followup_questions": 0.8333,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.9139,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-09",
+   "corpus_sha256": "2f1b5a2f8a4cc589",
+   "note": "Baseline: paper titles plus the model's own memory",
+   "team": "Benchmark team"
+  },
+  {
+   "split": "test",
+   "agent": "Astra (gpt-6-astra, high; Codex CLI)",
+   "per_type": {
+    "find_papers": 0.6736,
+    "comparison_table": 0.7833,
+    "citation_links": 0.9957,
+    "grounded_claims": 0.7569,
+    "followup_questions": 0.8611,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.8451,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-10",
+   "corpus_sha256": "2f1b5a2f8a4cc589",
+   "note": "Strict runner: 4/30 malformed-help/task-ID rejections scored as missing (0); no retries"
+  },
+  {
+   "split": "test",
+   "agent": "Claude Haiku 5.5, Claude Code subagents with corpus tools",
+   "per_type": {
+    "find_papers": 0.6191,
+    "comparison_table": 0.8278,
+    "citation_links": 0.7325,
+    "grounded_claims": 0.7153,
+    "followup_questions": 0.9622,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.8095,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-16",
+   "corpus_sha256": "2f1b5a2f8a4cc589",
+   "note": "Same protocol as B1: blind subagents, one per task type, 15 tool calls per item",
+   "team": "Benchmark team"
+  },
+  {
+   "split": "hard_test",
+   "agent": "Claude Opus 5.5, Claude Code subagents with corpus tools (B1)",
+   "per_type": {
+    "find_papers": 0.9339,
+    "comparison_table": 0.9352,
+    "citation_links": 1.0,
+    "grounded_claims": 0.9583,
+    "followup_questions": 0.8667,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.949,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-10",
+   "corpus_sha256": "27a806089e549c3a",
+   "note": "Baseline: blind subagents, one per task type, 15 tool calls per item",
+   "team": "Benchmark team"
+  },
+  {
+   "split": "hard_test",
+   "agent": "Claude Opus 5.5, titles only, no tools (B0)",
+   "per_type": {
+    "find_papers": 0.9639,
+    "comparison_table": 0.2315,
+    "citation_links": 0.0,
+    "grounded_claims": 0.5,
+    "followup_questions": 0.8,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.5826,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-10",
+   "corpus_sha256": "27a806089e549c3a",
+   "note": "Baseline: paper titles plus the model's own memory",
+   "team": "Benchmark team"
+  },
+  {
+   "split": "hard_test",
+   "agent": "Astra (gpt-6-astra, high; Codex CLI)",
+   "per_type": {
+    "find_papers": 0.7221,
+    "comparison_table": 0.8426,
+    "citation_links": 1.0,
+    "grounded_claims": 0.6589,
+    "followup_questions": 0.0,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.7039,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-10",
+   "corpus_sha256": "27a806089e549c3a",
+   "note": "Strict runner: 3/15 malformed-help/task-ID rejections scored as missing (0); no retries"
+  },
+  {
+   "split": "hard_test",
+   "agent": "Claude Haiku 5.5, Claude Code subagents with corpus tools",
+   "per_type": {
+    "find_papers": 0.6803,
+    "comparison_table": 0.9722,
+    "citation_links": 1.0,
+    "grounded_claims": 0.7708,
+    "followup_questions": 0.9167,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.89,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-11-16",
+   "corpus_sha256": "27a806089e549c3a",
+   "note": "Same protocol as B1: blind subagents, one per task type, 15 tool calls per item",
+   "team": "Benchmark team"
+  },
+  {
+   "split": "test",
+   "agent": "qwen3.5:9b on Ollama, code-led pipeline with corpus tools",
+   "per_type": {
+    "find_papers": 0.8017,
+    "comparison_table": 0.7056,
+    "citation_links": 1.0,
+    "grounded_claims": 0.8806,
+    "followup_questions": 0.8217,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.8683,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-12-16",
+   "corpus_sha256": "2f1b5a2f8a4cc589",
+   "note": "Agent team run, scores verified: no tool budget, up to 27 calls per item; test splits were also run during development",
+   "team": "Agent101"
+  },
+  {
+   "split": "hard_test",
+   "agent": "qwen3.5:9b on Ollama, code-led pipeline with corpus tools",
+   "per_type": {
+    "find_papers": 0.9172,
+    "comparison_table": 0.6111,
+    "citation_links": 1.0,
+    "grounded_claims": 0.9931,
+    "followup_questions": 0.8889,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.9017,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-12-16",
+   "corpus_sha256": "27a806089e549c3a",
+   "note": "Agent team run, scores verified: no tool budget, up to 25 calls per item; test splits were also run during development",
+   "team": "Agent101"
+  }
+ ],
+ "entries": [
+  {
+   "split": "dev",
+   "agent": "my-agent (ollama:qwen3.5:9b)",
+   "per_type": {
+    "find_papers": 0.8993,
+    "comparison_table": 0.75,
+    "citation_links": 1.0,
+    "grounded_claims": 1.0,
+    "followup_questions": 0.8222,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.9119,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-12-16",
+   "corpus_sha256": "2f1b5a2f8a4cc589",
+   "team": "Agent101"
+  },
+  {
+   "split": "hard_dev",
+   "agent": "my-agent (ollama:qwen3.5:9b)",
+   "per_type": {
+    "find_papers": 0.9087,
+    "comparison_table": 0.7778,
+    "citation_links": null,
+    "grounded_claims": 1.0,
+    "followup_questions": null,
+    "traps": 1.0
+   },
+   "hallucination_rate": 0.0,
+   "macro_avg": 0.9216,
+   "judge": "qwen3.5:9b, follow-up rubric v2",
+   "date": "2026-12-16",
+   "corpus_sha256": "27a806089e549c3a",
+   "team": "Agent101"
+  }
+ ]
+}

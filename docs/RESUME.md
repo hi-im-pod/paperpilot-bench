@@ -108,6 +108,15 @@ Phase 2 is built, published, and human-checked: both tracks, the console, the le
 - Tested on the RTX 5070 Ti: both options matched the host judge on all 44 known-answer cases, on the same `cuda_v13` backend. `docker stop` on the bundled image takes about 1 second.
 - Not tested: CPU-only and Mac.
 
+## Agent101 verification (2026-12-18)
+
+- **Verified and added.** An agent team's run (`qwen3.5:9b` on Ollama, with a code-led pipeline) on all four splits: main test 0.87, hard test 0.90. Rescoring all 20 of their runs reproduced every score. The record is `baselines/runs/agent101/README.md`. The README tables, `leaderboard/rows.json`, and the screenshot carry the new rows.
+- **Why the team couldn't post.** The page told a signed-in person "Posting needs this page open while signed in to claude.ai." claude.ai gives a page the viewer's identity only for the owner's organization and people invited by email. From the public link, `claude.use("user")` is null and every write is refused. The page now says the link is view-only and what to do instead. To let a team post, invite their claude.ai email as a Contributor.
+- **The form takes dev runs only.** Test rows go into the `official` collection from the owner's account.
+- **Live.** The two test rows (`official/agent101-test`, `official/agent101-hard-test`) were written and the page republished from the owner's account on 2026-12-18.
+- **`leaderboard/mock_page.py`** builds a local copy of the page with a mock runtime for four kinds of visitor: signed out, signed in from the public link, invited viewer, and contributor. The screenshot in `docs/img/` comes from it with `leaderboard/rows.json`.
+- **Known gap.** The console's leaderboard entry gives the judge as `qwen3.5:9b` with no rubric version, so the page labels a pasted dev run "rubric v1". Until `Run.summary()` writes the version, add `, follow-up rubric v2` to the entry's `judge` field before posting.
+
 1. **Local-model test runs.** Cut on 2026-11-10 because the GPU is shared; only Qwen's dev run exists. To run them: `b1_search_read.py --tasks tasks/test.jsonl --provider ollama --model qwen3.5:9b`, the same with `gemma4:12b`, and the hard track with `PAPERPILOT_CORPUS=corpus/hard/papers.jsonl`. At about 3 minutes per item, all four take several hours. Score with `--judge ollama:qwen3.5:9b`, add rows to the README and the leaderboard's `official` collection.
 2. **Optional: a paraphrase example in the claim-support rubric**, since most human disagreements came from reading it strictly. Bump `PROMPT_VERSIONS["claim_support"]` and rescore the official rows if you do; every claim decision would be re-judged.
 3. **Optional: review `scoring/judge_eval_cases.jsonl`**, the known-answer cases behind `docs/judge_comparison.md`.

@@ -1,4 +1,5 @@
 <title>PaperPilot-Bench Leaderboard</title>
+<meta name="claude:search" content="A public leaderboard for PaperPilot-Bench, a benchmark of research agents on closed corpora of arXiv papers. Ranked tables show per-task scores for the main and hard test tracks, plus self-reported dev runs, with a form for invited teams to post a run.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
@@ -74,7 +75,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 
   <section>
     <h2>Post a run</h2>
-    <p class="note">In the console, open a finished run and choose Copy leaderboard entry. Paste it here.</p>
+    <p class="note">In the console, open a finished run and choose Copy leaderboard entry. Paste it here. Posting works for people the benchmark team has invited; from the public link, send the entry to the benchmark team instead.</p>
     <form id="post-form">
       <div><label for="team">Team name</label><input id="team" maxlength="60" placeholder="Team 4"></div>
       <div><label for="entry">Leaderboard entry</label><textarea id="entry" spellcheck="false" placeholder='{"bench": "paperpilot-bench", "split": "dev", "agent": "...", "per_type": {...}, ...}'></textarea></div>
@@ -92,6 +93,10 @@ const CORPUS = {dev: MAIN, test: MAIN, hard_dev: HARD, hard_test: HARD};
 const TRACK = {dev: "main track", hard_dev: "hard track"};
 const $ = id => document.getElementById(id);
 let db = null, user = null, official = [], mine = [], all = [];
+// claude.ai tells the page who is viewing only for the owner's organization and people invited by email.
+// Someone signed in who opened the public link gets the rows but no identity, and can never write, so
+// "sign in" is the wrong advice for them: it sent one team in circles (2026-12-18).
+const VIEW_ONLY = "You're signed in, but the public link is view-only. Send your entry to the benchmark team, or ask them for a Contributor invite.";
 
 function rampColor(v) {
   const css = getComputedStyle(document.documentElement);
@@ -148,7 +153,8 @@ $("post-form").addEventListener("submit", async ev => {
   ev.preventDefault();
   const msg = $("post-msg");
   msg.className = "msg";
-  if (!db || !user) { msg.className = "msg bad"; msg.textContent = "Posting needs this page open while signed in to claude.ai."; return; }
+  if (!db) { msg.className = "msg bad"; msg.textContent = "Posting needs this page open while signed in to claude.ai."; return; }
+  if (!user) { msg.className = "msg bad"; msg.textContent = VIEW_ONLY; return; }
   const team = $("team").value.trim();
   if (!team) { msg.className = "msg bad"; msg.textContent = "Enter your team name."; $("team").focus(); return; }
   const {entry, error} = parseEntry($("entry").value.trim());
@@ -176,6 +182,7 @@ head("official-head"); head("hard-head"); head("self-head"); render();
   db = await window.claude?.use?.("db") ?? null;
   user = await window.claude?.use?.("user") ?? null;
   if (!db) { clearTimeout(timer); render(); return; }
+  if (!user) { $("post-msg").className = "msg bad"; $("post-msg").textContent = VIEW_ONLY; }
   db.collection("official").onSnapshot(s => { clearTimeout(timer); official = s.docs.map(d => d.data()); render(); },
     () => { official = []; render(); });
   db.collection("entries").onSnapshot(s => {

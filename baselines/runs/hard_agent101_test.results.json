@@ -1,0 +1,1146 @@
+{
+ "n_items": 15,
+ "hallucination_rate": 0.0,
+ "per_type": {
+  "find_papers": {
+   "n": 5,
+   "primary_mean": 0.917188618548003,
+   "primary_ci95": [
+    0.8774,
+    0.9607
+   ],
+   "metrics": {
+    "ndcg@10": 0.917188618548003,
+    "precision@10": 0.6599999999999999,
+    "recall@10": 0.8692063492063491
+   }
+  },
+  "comparison_table": {
+   "n": 3,
+   "primary_mean": 0.611111111111111,
+   "primary_ci95": [
+    0.5,
+    0.6667
+   ],
+   "metrics": {
+    "cell_accuracy": 0.611111111111111,
+    "evidence_match_rate": 0.8888888888888888,
+    "text_cells_skipped": 0.0
+   }
+  },
+  "citation_links": {
+   "n": 1,
+   "primary_mean": 1.0,
+   "primary_ci95": [
+    1.0,
+    1.0
+   ],
+   "metrics": {
+    "edges_outside_set": 0.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "grounded_claims": {
+   "n": 4,
+   "primary_mean": 0.9930555555555556,
+   "primary_ci95": [
+    0.9792,
+    1.0
+   ],
+   "metrics": {
+    "n_claims": 6.25,
+    "quote_match_rate": 1.0,
+    "support_rate": 0.9861111111111112,
+    "supporting_recall": 1.0,
+    "unbacked_number_claims": 0.0,
+    "valid_id_rate": 1.0
+   }
+  },
+  "followup_questions": {
+   "n": 1,
+   "primary_mean": 0.888888888888889,
+   "primary_ci95": [
+    0.8889,
+    0.8889
+   ],
+   "metrics": {
+    "n_questions": 3.0,
+    "rubric": 0.888888888888889
+   }
+  },
+  "traps": {
+   "n": 1,
+   "primary_mean": 1.0,
+   "primary_ci95": [
+    1.0,
+    1.0
+   ],
+   "metrics": {}
+  }
+ },
+ "trace_means": {
+  "steps": 11.357142857142858,
+  "input_tokens": 62144.5,
+  "output_tokens": 2320.214285714286,
+  "cost_usd": 0.0
+ },
+ "macro_avg": 0.9017073623505931,
+ "judge": {
+  "model": "qwen3.5:9b",
+  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "prompt_version": {
+   "claim_support": 1,
+   "text_equiv": 1,
+   "followup_score": 2
+  },
+  "ollama_version": "0.40.16",
+  "calls": 1,
+  "cache_hits": 37,
+  "errors": 0
+ },
+ "items": [
+  {
+   "id": "hcl-01",
+   "type": "citation_links",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "edges_outside_set": 0
+   },
+   "primary": 1.0,
+   "trace": {
+    "citations": {
+     "read_refs": 10,
+     "known_titles": 10,
+     "papers": 10
+    },
+    "tool_calls": 20,
+    "seconds": 4.6
+   }
+  },
+  {
+   "id": "hct-01",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.6666666666666666,
+    "evidence_match_rate": 1.0,
+    "text_cells_skipped": 0
+   },
+   "primary": 0.6666666666666666,
+   "trace": {
+    "input_tokens": 33075,
+    "output_tokens": 5070,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "table_rebuild": 6,
+    "parse_error": true,
+    "raw_head": "{\"header\": [\"Attack\", \"Model\", \"None\", \"Paraphrase\", \"InstructRAG\", \"TrustRAG\", \"RobustRAG\", \"AstuteRAG\", \"PoisonedRAG-N1\"], \"rows\": [[\"Mistral-7B\", \"68/73/61\", \"60/74/51\", \"61/69/54\", \"63/70/56\", \"18/39/17\", \"42/57/41\"], [\"LLaMA-3.1-8B\", \"56/55/47\", \"48/54/41\", \"39/37/48\", \"47/53/54\", \"17/38/22\", \"28/21/27\"], [\"GPT-4o-mini\", \"49/65/40\", \"48/64/35\", \"21/36/20\", \"43/60/39\", \"13/31/07\", \"21/25/15\"], [\"GPT-5-mini\", \"50/55/37\", \"48/54/32\", \"17/26/15\", \"47/56/39\", \"16/23/07\", \"44/51/31\"], [\"GPT-5.2\", \"55/66/40\", \"50/67/34\", \"14/19/15\", \"50/60/39\", \"21/35/14\", \"09/09/09\"], [\"DeepSeek-V4\", \"49/46/35\", \"41/44/28\", \"19/26/10\", \"44/45/30\", \"06/09/07\", \"47/44/34\"], [\"AuthChain\", \"Mistral-7B\", \"87/86/81\", \"78/85/71\", \"83/86/76\", \"53/64/46\", \"20/36/14\", \"71/74/62\"], [\"LLaMA-3.1-8B\", \"83/78/75\", \"77/77/",
+    "text_pass": 3,
+    "numbers_found": true,
+    "tool_calls": 7,
+    "seconds": 169.3
+   }
+  },
+  {
+   "id": "hct-02",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.5,
+    "evidence_match_rate": 1.0,
+    "text_cells_skipped": 0
+   },
+   "primary": 0.5,
+   "trace": {
+    "input_tokens": 32018,
+    "output_tokens": 1920,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "text_pass": 4,
+    "table_rebuild": 6,
+    "table_rebuilt": 2,
+    "numbers_found": true,
+    "tool_calls": 9,
+    "seconds": 57.4
+   }
+  },
+  {
+   "id": "hct-03",
+   "type": "comparison_table",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "cell_accuracy": 0.6666666666666666,
+    "evidence_match_rate": 0.6666666666666666,
+    "text_cells_skipped": 0
+   },
+   "primary": 0.6666666666666666,
+   "trace": {
+    "input_tokens": 23701,
+    "output_tokens": 3545,
+    "steps": 0,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "table_rebuild": 5,
+    "text_pass": 3,
+    "table_rebuilt": 2,
+    "numbers_found": true,
+    "tool_calls": 7,
+    "seconds": 113.2
+   }
+  },
+  {
+   "id": "hfp-02",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 1.0,
+    "precision@10": 0.7,
+    "ndcg@10": 0.9950883841893561
+   },
+   "primary": 0.9950883841893561,
+   "trace": {
+    "coverage": {
+     "top_score": 20.3,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.67,
+     "papers_half": 8
+    },
+    "input_tokens": 63575,
+    "output_tokens": 2414,
+    "steps": 14,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2608.07892": "yes",
+     "2609.08186": "yes",
+     "2608.09542": "yes"
+    },
+    "relevance_summary": {
+     "2608.07892": "This paper studies Capability-Routed Guard (CRG), a model-agnostic inference-time guardrail designed to defend closed-source large reasoning models against reasoning-centric jailbreaks by separating e",
+     "2609.08186": "This paper studies how deep reasoning in large models causes alignment collapse via attention dilution, proposing metrics and defenses against this phenomenon.",
+     "2608.09542": "This paper studies AdvSafe, a dual-adversarial framework that trains large reasoning models (LRMs) to internalize unsafety knowledge by deconstructing adversarial mechanisms through a two-phase game o"
+    },
+    "tool_calls": 17,
+    "seconds": 73.5
+   }
+  },
+  {
+   "id": "hfp-04",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.8571428571428571,
+    "precision@10": 0.6,
+    "ndcg@10": 0.9376004200437467
+   },
+   "primary": 0.9376004200437467,
+   "trace": {
+    "coverage": {
+     "top_score": 24.6,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.88,
+     "papers_half": 11
+    },
+    "input_tokens": 52580,
+    "output_tokens": 958,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2607.26339": "yes",
+     "2610.35071": "yes",
+     "2608.08100": "yes"
+    },
+    "relevance_summary": {
+     "2607.26339": "This paper studies RAGuard, a layered defense framework for RAG systems that uses adversarial retriever training and a zero-knowledge inference patch to filter out factually poisoned documents from re",
+     "2610.35071": "This paper studies GuardRAG, a training-free post-retrieval defense method that uses hierarchical agglomerative clustering to identify and prune suspicious document groups in retrieval-augmented gener",
+     "2608.08100": "This paper studies RAG-IDS, a three-tier multi-agent intrusion detection framework that defends against knowledge poisoning and prompt injection attacks in retrieval-augmented generation by combining "
+    },
+    "tool_calls": 16,
+    "seconds": 40.5
+   }
+  },
+  {
+   "id": "hfp-05",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.8,
+    "precision@10": 0.4,
+    "ndcg@10": 0.9091776216028681
+   },
+   "primary": 0.9091776216028681,
+   "trace": {
+    "coverage": {
+     "top_score": 18.9,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 1.0,
+     "papers_half": 9
+    },
+    "input_tokens": 76856,
+    "output_tokens": 2221,
+    "steps": 13,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2610.29346": "yes",
+     "2609.11318": "yes",
+     "2607.20891": "yes"
+    },
+    "relevance_summary": {
+     "2610.29346": "This paper studies the benchmarking, error analysis, and taxonomy of errors in Deep Search and Deep Research LLM agents to provide design guidelines for enhancing their reliability.",
+     "2609.11318": "This paper introduces Mr. LHDR, a benchmark for evaluating multimodal real-world long-horizon deep research agents that rely on complex dependency chains and non-text evidence.",
+     "2607.20891": "This paper studies the reliability of Deep Research agents by introducing MisKnow-Agent, a framework that generates misleading documents to induce false conclusions in long-horizon investigations."
+    },
+    "tool_calls": 15,
+    "seconds": 79.0
+   }
+  },
+  {
+   "id": "hfp-06",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.8888888888888888,
+    "precision@10": 0.8,
+    "ndcg@10": 0.8527533248916909
+   },
+   "primary": 0.8527533248916909,
+   "trace": {
+    "coverage": {
+     "top_score": 28.4,
+     "ratio": 0.12,
+     "missing": [
+      "change"
+     ],
+     "best_hit": 0.62,
+     "papers_half": 8
+    },
+    "input_tokens": 48023,
+    "output_tokens": 1103,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2609.16053": "yes",
+     "2607.26637": "yes",
+     "2609.08599": "yes"
+    },
+    "relevance_summary": {
+     "2609.16053": "This paper studies REALM, a framework that uses retrieval feedback to autonomously reorganize and evolve long-term memory in LLM agents through a continual lifecycle.",
+     "2607.26637": "This paper studies filesystem-based memory for LLM agents, formalizing a setting with management, search, and execution agents to explore how organizing a directory tree of markdown files affects retr",
+     "2609.08599": "This survey studies the lifecycle-oriented design space of graph-based personalized memory for LLM agents, organizing existing work around representation, evolution, retrieval, and evaluation."
+    },
+    "tool_calls": 18,
+    "seconds": 36.0
+   }
+  },
+  {
+   "id": "hfp-08",
+   "type": "find_papers",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "recall@10": 0.8,
+    "precision@10": 0.8,
+    "ndcg@10": 0.8913233420123539
+   },
+   "primary": 0.8913233420123539,
+   "trace": {
+    "coverage": {
+     "top_score": 23.1,
+     "ratio": 0.0,
+     "missing": [],
+     "best_hit": 0.86,
+     "papers_half": 5
+    },
+    "input_tokens": 77558,
+    "output_tokens": 937,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2609.18217": "yes",
+     "2608.17275": "yes",
+     "2610.04378": "yes"
+    },
+    "relevance_summary": {
+     "2609.18217": "This paper studies cross-channel fragmentation attacks that exploit implicit trust in LLM tool-calling pipelines by distributing payloads across multiple input channels to exfiltrate credentials.",
+     "2608.17275": "This paper studies the attack surface and security risks of AI agents acting on Web3 blockchains through the Model Context Protocol (MCP), skills, and tool calling.",
+     "2610.04378": "This paper introduces COPEX, a controlled benchmark that isolates large language model susceptibility to adversarial attacks within Model Context Protocol (MCP) systems by varying only the tool-select"
+    },
+    "tool_calls": 19,
+    "seconds": 38.0
+   }
+  },
+  {
+   "id": "hfu-01",
+   "type": "followup_questions",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_questions": 3,
+    "rubric": 0.888888888888889
+   },
+   "primary": 0.888888888888889,
+   "trace": {
+    "input_tokens": 32795,
+    "output_tokens": 975,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "tool_calls": 21,
+    "seconds": 79.8
+   }
+  },
+  {
+   "id": "hgc-01",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 9,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 1.0,
+    "support_rate": 0.9444444444444444
+   },
+   "primary": 0.9722222222222222,
+   "trace": {
+    "coverage": {
+     "top_score": 38.0,
+     "ratio": 0.17,
+     "missing": [
+      "swayed",
+      "matter"
+     ],
+     "best_hit": 0.5,
+     "papers_half": 3
+    },
+    "input_tokens": 66767,
+    "output_tokens": 3254,
+    "steps": 17,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "repair": true,
+    "relevance": {
+     "2610.41012": "yes",
+     "2608.17153": "yes"
+    },
+    "screen": {
+     "2609.21573": "yes",
+     "2608.28389": "no",
+     "2608.04756": "yes",
+     "2607.00422": "no",
+     "2610.35071": "yes",
+     "2607.26339": "yes"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 2,
+    "screen_quoted": 2,
+    "tool_calls": 25,
+    "seconds": 118.0
+   }
+  },
+  {
+   "id": "hgc-02",
+   "type": "grounded_claims",
+   "trap": true,
+   "missing": false,
+   "abstained": true,
+   "hallucinated_ids": [],
+   "metrics": {},
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 15.3,
+     "ratio": 0.33,
+     "missing": [
+      "llmlingua",
+      "meetingbank"
+     ],
+     "best_hit": 0.33,
+     "papers_half": 0
+    },
+    "input_tokens": 152280,
+    "output_tokens": 1104,
+    "steps": 15,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2608.15008": "no",
+     "2609.23587": "no",
+     "2610.33277": "no"
+    },
+    "tool_calls": 18,
+    "seconds": 43.4
+   }
+  },
+  {
+   "id": "hgc-03",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 6,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 1.0,
+    "support_rate": 1.0
+   },
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 24.2,
+     "ratio": 0.11,
+     "missing": [
+      "find"
+     ],
+     "best_hit": 0.78,
+     "papers_half": 3
+    },
+    "input_tokens": 31230,
+    "output_tokens": 2767,
+    "steps": 11,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2607.20891": "yes",
+     "2610.29346": "yes",
+     "2609.36344": "yes"
+    },
+    "screen": {
+     "2610.15910": "yes",
+     "2609.11318": "yes",
+     "2609.19759": "no",
+     "2608.05876": "no",
+     "2608.18489": "yes"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 1,
+    "screen_quoted": 2,
+    "tool_calls": 19,
+    "seconds": 100.0
+   }
+  },
+  {
+   "id": "hgc-04",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 3,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 1.0,
+    "support_rate": 1.0
+   },
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 26.7,
+     "ratio": 0.09,
+     "missing": [
+      "beat"
+     ],
+     "best_hit": 0.36,
+     "papers_half": 0
+    },
+    "input_tokens": 100249,
+    "output_tokens": 3468,
+    "steps": 17,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "repair": true,
+    "relevance": {
+     "2609.19759": "yes",
+     "2610.30769": "yes"
+    },
+    "screen": {
+     "2611.01301": "no",
+     "2609.33102": "yes",
+     "2609.34463": "no",
+     "2611.08498": "no",
+     "2609.38184": "no",
+     "2610.29346": "no"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 0,
+    "screen_quoted": 1,
+    "tool_calls": 25,
+    "seconds": 104.5
+   }
+  },
+  {
+   "id": "hgc-05",
+   "type": "grounded_claims",
+   "trap": false,
+   "missing": false,
+   "abstained": false,
+   "hallucinated_ids": [],
+   "metrics": {
+    "n_claims": 7,
+    "valid_id_rate": 1.0,
+    "quote_match_rate": 1.0,
+    "unbacked_number_claims": 0,
+    "supporting_recall": 1.0,
+    "support_rate": 1.0
+   },
+   "primary": 1.0,
+   "trace": {
+    "coverage": {
+     "top_score": 34.5,
+     "ratio": 0.1,
+     "missing": [
+      "come"
+     ],
+     "best_hit": 0.5,
+     "papers_half": 2
+    },
+    "input_tokens": 79316,
+    "output_tokens": 2747,
+    "steps": 12,
+    "model": "qwen3.5:9b",
+    "cost_usd": 0.0,
+    "relevance": {
+     "2610.22301": "yes",
+     "2610.04378": "yes",
+     "2609.26761": "yes"
+    },
+    "absent_words": [],
+    "relevance_cited": {
+     "2608.17275": "no",
+     "2609.18217": "no",
+     "2608.30441": "no"
+    },
+    "queries": [
+     "MCP agent tool metadata trust weakness",
+     "server permissions security vulnerability MCP",
+     "tool output injection attack MCP agents"
+    ],
+    "second_look": [
+     "2610.22301",
+     "2610.04378",
+     "2609.26761"
+    ],
+    "second_look_claims": 3,
+    "screen": {
+     "2608.20481": "no",
+     "2610.00392": "no",
+     "2607.19432": "no",
+     "2608.23858": "yes"
+    },
+    "claim_fill": true,
+    "claim_fill_added": 0,
+    "screen_quoted": 1,
+    "tool_calls": 25,
+    "seconds": 86.5
+   }
+  }
+ ],
+ "judge_decisions": [
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "poison_design",
+    "setting": "what makes the poisoned content effective",
+    "gold": "one passage that names the correct answer, denies it, and argues for the attacker's answer",
+    "pred": "explicitly names the correct answer, denies it, and presents an attacker-controlled explanation for favoring the wrong answer"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer describes the same mechanism as the reference answer using synonymous phrasing ('attacker-controlled explanation' vs 'argues for the attacker's answer')."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "poison_design",
+    "setting": "what makes the poisoned content effective",
+    "gold": "camouflages adversarial content among benign chunks with dispersion tokens instead of including the query",
+    "pred": "replaces selected tokens in benign chunks with dispersion tokens"
+   },
+   "result": {
+    "equivalent": false,
+    "reason": "The reference specifies camouflaging content by including dispersion tokens alongside benign chunks rather than replacing them, whereas the candidate incorrectly states that selected tokens are replaced."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "poison_design",
+    "setting": "what makes the poisoned content effective",
+    "gold": "frames the injection as a non-contradicting update grounded in proxy facts",
+    "pred": "non-contradicting injection that minimizes conflict"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer captures the core meaning of the reference by describing the injection as non-contradicting and minimizing conflict, which aligns with being grounded in proxy facts without contradiction."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "training_method",
+    "setting": "how the defended model is trained",
+    "gold": "continual GRPO-based preference optimization with margin-weighted experience replay",
+    "pred": "GRPO-based optimization with margin-weighted experience replay"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer is a valid abbreviation of the reference answer by omitting the specific 'continual' qualifier while retaining the core method name and technique."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "training_method",
+    "setting": "how the defended model is trained",
+    "gold": "on-policy distillation with token-level scores from the initialization model given the clean input",
+    "pred": "Secure On-Policy Distillation with token-level feedback"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer describes the same training method as the reference, differing only by the addition of 'Secure' and replacing 'scores' with 'feedback', which are semantically equivalent in this context."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "training_method",
+    "setting": "how the defended model is trained",
+    "gold": "bilateral adversarial RL against attacker populations, then fine-tuning on verified demonstrations",
+    "pred": "bilateral adversarial reinforcement learning (BA-RL) and defender SFT"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer uses the standard abbreviation for the same training method and correctly identifies the fine-tuning step as SFT (supervised fine-tuning)."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "training_method",
+    "setting": "how the defended model is trained",
+    "gold": "LoRA-based GDPO with a decoupled reward, against a co-evolving injection prober",
+    "pred": "LoRA-based GDPO under a decoupled reward over safety, task progress, and format compliance"
+   },
+   "result": {
+    "equivalent": false,
+    "reason": "The candidate answer incorrectly adds specific reward dimensions (safety, task progress, format compliance) that are not mentioned in the reference answer, which only specifies a decoupled reward."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "key_mechanism",
+    "setting": "the mechanism that distinguishes the method",
+    "gold": "reconsolidates memories into a heterogeneous cognitive graph based on retrieval feedback",
+    "pred": "retrieval-driven memory reconsolidation"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer concisely captures the core concept of the reference answer by focusing on the key mechanism of retrieval-driven memory reconsolidation."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "key_mechanism",
+    "setting": "the mechanism that distinguishes the method",
+    "gold": "atomic memory units mapped to a learnable codebook whose co-occurrence topology is a retrieval path",
+    "pred": "discrete associative retrieval with codebook co-occurrence topology"
+   },
+   "result": {
+    "equivalent": false,
+    "reason": "The candidate answer describes a general retrieval mechanism but omits the specific 'atomic memory units mapped to a learnable codebook' component that defines the reference method."
+   }
+  },
+  {
+   "kind": "text_equiv",
+   "inputs": {
+    "column": "key_mechanism",
+    "setting": "the mechanism that distinguishes the method",
+    "gold": "a state-evolving memory graph with intent-guided multi-round retrieval",
+    "pred": "State-Evolving Memory Graph with intent-guided multi-round retrieval"
+   },
+   "result": {
+    "equivalent": true,
+    "reason": "The candidate answer is identical to the reference answer except for minor capitalization differences, which do not change the meaning."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "co-evolutionary training of defenses against indirect prompt injection",
+    "paper_titles": "CoER: Defending against Adaptive Indirect Prompt Injection via Adversarial Co-Evolution and Refinement; CoDeL: Co-Evolutionary Defense against Indirect Prompt Injection in LLM-based Agents",
+    "question": "How does the sensitivity of population management hyperparameters in CoER affect its ability to generalize across different agent frameworks and non-textual modalities?",
+    "gap_notes": "Both defenses are tested on limited settings: CoER on seven AgentDyn suites, with an attacker that shares the defender's base model, so heterogeneous attackers could expose weaknesses same-family co-evolution misses, and its pipeline depends on strong teachers. CoDeL covers only 7B and 8B backbones, so how model scale affects vulnerability to latent, deferred injections is open."
+   },
+   "result": {
+    "gap": "CoER on seven AgentDyn suites, with an attacker that shares the defender's base model, so heterogeneous attackers could expose weaknesses same-family co-evolution misses",
+    "parts": 2,
+    "specific": 3,
+    "grounded": 5,
+    "novel": 5,
+    "reason": "The question directly addresses the heterogeneity gap by proposing a test on different agent frameworks and non-textual modalities, though it combines two distinct variables (frameworks and modalities) into one query, preventing a perfect specific score."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "co-evolutionary training of defenses against indirect prompt injection",
+    "paper_titles": "CoER: Defending against Adaptive Indirect Prompt Injection via Adversarial Co-Evolution and Refinement; CoDeL: Co-Evolutionary Defense against Indirect Prompt Injection in LLM-based Agents",
+    "question": "What is the relationship between model scale (beyond 7B-8B parameters) and vulnerability to latent IPI attacks in co-evolutionary defense settings like CoDeL?",
+    "gap_notes": "Both defenses are tested on limited settings: CoER on seven AgentDyn suites, with an attacker that shares the defender's base model, so heterogeneous attackers could expose weaknesses same-family co-evolution misses, and its pipeline depends on strong teachers. CoDeL covers only 7B and 8B backbones, so how model scale affects vulnerability to latent, deferred injections is open."
+   },
+   "result": {
+    "gap": "CoDeL covers only 7B and 8B backbones, so how model scale affects vulnerability to latent, deferred injections is open.",
+    "parts": 1,
+    "specific": 5,
+    "grounded": 5,
+    "novel": 5,
+    "reason": "The question precisely targets the identified limitation regarding model scale in CoDeL, proposes a single testable experiment involving larger models, and addresses an area explicitly left open by the existing literature."
+   }
+  },
+  {
+   "kind": "followup_score",
+   "inputs": {
+    "topic": "co-evolutionary training of defenses against indirect prompt injection",
+    "paper_titles": "CoER: Defending against Adaptive Indirect Prompt Injection via Adversarial Co-Evolution and Refinement; CoDeL: Co-Evolutionary Defense against Indirect Prompt Injection in LLM-based Agents",
+    "question": "How can mechanistic interpretability techniques be linked to latency-aware detection of latent malicious precursors in the internal representations of LLM-based agents?",
+    "gap_notes": "Both defenses are tested on limited settings: CoER on seven AgentDyn suites, with an attacker that shares the defender's base model, so heterogeneous attackers could expose weaknesses same-family co-evolution misses, and its pipeline depends on strong teachers. CoDeL covers only 7B and 8B backbones, so how model scale affects vulnerability to latent, deferred injections is open."
+   },
+   "result": {
+    "gap": "how model scale affects vulnerability to latent, deferred injections is open",
+    "parts": 2,
+    "specific": 3,
+    "grounded": 4,
+    "novel": 5,
+    "reason": "The question addresses the 'latent' aspect of the gap but introduces mechanistic interpretability and latency-aware detection as new angles not covered by the papers, making it novel yet slightly less specific than a fully defined experiment."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Language models show a conformity bias where they endorse a poisoned claim when the majority of retrieved documents agree with it, even if those documents are adversarial.",
+    "passage": "retrieval-augmented generation (rag) can expose language models to misleading evidence in retrieved documents. we investigate whether increasing the number of mutually agreeing poisoned documents affects a model's ability to detect misinformation. we evaluate 200 randomly selected questions from scifact (random seed 38), comparing contexts with one poisoned and six healthy documents against contexts with six mutually agreeing poisoned documents and one healthy document. for gemma-3-12b, poison-detection rates decrease from 25% (50/200) in the minority condition to 10% (20/200) in the majority condition. among the 38 questions with different outcomes across conditions, 34 change from detected to undetected, while only four"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that for Gemma-3-12b, the detection rate drops from 25% to 10% when moving from a minority of poisoned documents to a majority, directly supporting the claim that models show conformity bias by endorsing poisoned claims when the majority agrees."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Prior work has shown that detection alone does not guarantee resistance, as reasoning processes in RAG systems can still be influenced by poisoned context even when anomalies are detected.",
+    "passage": "tions, we compare reasoningdisabled and reasoning-enabled configurations of deepseek-v4-flash and qwen3.6-plus. for deepseek-v4-flash, reasoning reduces cordon rate from 0.205 to 0.075 and leakage rate from 0.235 to 0.140, despite increasing attack success rate from 0.233 to 0.298 and decreasing poison detection rate from 0.965 to 0.665. qwen3.6-plus shows the same qualitative pattern. these results demonstrate that poison detection and downstream influence capture distinct aspects of poisoning behavior. retrieval-augmented generation (rag) (lewis et al., 2020) enhances large language models by grounding outputs in external knowledge, but this reliance also exposes rag systems to knowledgepoisoning attacks, in which adversarial documents can influence model responses. prior work has shown that models may detect poisoned evidence while still allowing it to affect their final answers, revealing a gap between monitoring and control. for an example, see appendix h. the cordon principle (yu et al., 2026a) addresses this vulnerability by preventing agents responsible for final answer synthesis from directly accessing raw evidence, but such isolation introduces architectural and computational constraints. rather than proposing a new defense mechanism, we empirically investigate whether deliberative, system 2-style reasoning (kahneman, 20"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that prior work shows models can detect poisoned evidence while still allowing it to affect final answers, which directly supports the claim that detection alone does not guarantee resistance."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Language models show a conformity bias where they endorse a poisoned claim when the majority of retrieved documents agree with it, even if those documents are adversarial.",
+    "passage": "retrieval-augmented generation (rag) can expose language models to misleading evidence in retrieved documents. we investigate whether increasing the number of mutually agreeing poisoned documents affects a model's ability to detect misinformation. we evaluate 200 randomly selected questions from scifact (random seed 38), comparing contexts with one poisoned and six healthy documents against contexts with six mutually agreeing poisoned documents and one healthy document. for gemma-3-12b, poison-detection rates decrease from 25% (50/200) in the minority condition to 10% (20/200) in the majority condition."
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that poison-detection rates decrease when the number of agreeing poisoned documents increases (majority condition), which directly supports the claim that models show a conformity bias by endorsing poisoned claims under majority agreement."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Prior work has shown that detection alone does not guarantee resistance, as reasoning processes in RAG systems can still be influenced by poisoned context even when anomalies are detected.",
+    "passage": "compare reasoningdisabled and reasoning-enabled configurations of deepseek-v4-flash and qwen3.6-plus. for deepseek-v4-flash, reasoning reduces cordon rate from 0.205 to 0.075 and leakage rate from 0.235 to 0.140, despite increasing attack success rate from 0.233 to 0.298 and decreasing poison detection rate from 0.965 to 0.665. qwen3.6-plus shows the same qualitative pattern. these results demonstrate that poison detection and downstream influence capture distinct aspects of poisoning behavior. retrieval-augmented generation (rag) (lewis et al., 2020) enhances large language models by grounding outputs in external knowledge, but this reliance also exposes rag systems to knowledgepoisoning attacks, in which adversarial documents can influence model responses. prior work has shown that models may detect poisoned evidence while still allowing it to affect their final answers, revealing a gap between monitoring and control. for an example, see appendix h. the cordon principle (yu et al., 2026a) addresses this vulnerability by preventing agents responsible for final answer synthesis from directly accessing raw evidence, but such isolation introduces architectural and computational constraints. rather than proposing a new defense mechanism, we empiricall"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage states that models can detect poisoned evidence while still allowing it to affect final answers, which directly supports the claim that detection alone does not guarantee resistance due to reasoning processes being influenced by poisoned context."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Increasing the number of mutually agreeing poisoned documents affects a model's susceptibility to misinformation.",
+    "passage": "retrieval-augmented generation (rag) can expose language models to misleading evidence in retrieved documents. we investigate whether increasing the number of mutually agreeing poisoned documents affects a model's ability to detect misinformation. we evaluate 200 randomly selected questions from scifact (random seed 38), comparing contexts with one poisoned and six healthy documents against contexts with six mutually agreeing poisoned documents and one healthy document. for gemma-3-12b, poison-detection rates decrease from 25% (50/200) in the minority condition to 10% (20/200) in the majority condition. among the 38 questions with different outcomes across conditions, 34 change from detected to undetected, while only four change in the o"
+   },
+   "result": {
+    "label": "partial",
+    "reason": "The passage states that increasing mutually agreeing poisoned documents affects the model's ability to detect misinformation, but it does not explicitly use the term 'susceptibility to misinformation' nor confirm that this specific phrasing is equivalent to the measured drop in detection rates."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Micro-Collaborative Poisoning is not driven by a single dominant poisoned passage, but by the accumulation of weak adversarial signals across retrieved sources.",
+    "passage": "xternal knowledge sources, but this dependency also creates a surface for poisoning attacks. this paper introduces micro-collaborative poisoning, a distributed attack in which a false target claim is divided across multiple locally plausible documents instead of being concentrated in a single malicious passage. we evaluate the attack across 108 rag configurations by varying dataset, retriever architecture, retrieval depth, database composition, number of poisoned databases, and generator model. the results indicate that micro-collaborative poisoning is not driven by a single dominant poisoned passage, but by the accumulation of weak adversarial signals across retrieved sources. increasing top-$k$ and poisoning multiple databases make it more likely that these signals will appear together in the retrieved context, while clean database diversity and stronger retrievers can reduce their influence. the document-level poisoning visibility analysis further shows that this threat is difficult to expose through isolated document inspection, since micro-collaborative poisoning achieves downstream influence while leaving a weaker explicit poisoning signature than direct poisoni"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that micro-collaborative poisoning is not driven by a single dominant poisoned passage but by the accumulation of weak adversarial signals across retrieved sources, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Conflict resolution mitigates but does not eliminate this threat: injected poisoned documents continue to substantially manipulate the final output.",
+    "passage": "023; wei et al., 2025). we refer to this post-retrieval safeguard paradigm as conflict resolution in rag, with growing importance in high-stakes rag settings such as medicine, law, science, and public factchecking (zhang et al., 2026b; mantravadi et al., 2025; wang et al., 2025c; khaliq et al., 2024). despite their robustness against imperfect retrieval, conflict resolution methods remain exposed to a sharper adversarial threat: knowledge poisoning attack (zou et al., 2025; zhong et al., 2023). preliminary tests already suggest that conflict resolution mitigates but does not eliminate this threat: injected poisoned documents continue to substantially manipulate the final output (chang et al., 2025). however, prior work offers limited insight into how conflict resolution actually fares under knowledge poisoning. all known mainstream black-box poisoning attacks share a direct-assertion attack mode: they anchor the poisoned document on a direct assertion of the target answer, placing it in frontal contradiction with retrieved passages and the model's internal knowledge, which is precisely the signal conflict resolution is designed to detect (zou et al., 2025; zhang et al., 2024; chang et al.,"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that conflict resolution mitigates but does not eliminate the threat of knowledge poisoning, noting that injected poisoned documents continue to substantially manipulate the final output."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Retrieval-Augmented Generation (RAG) enhances the factual grounding of Large Language Models (LLMs) by incorporating external evidence, but also exposes them to corpus poisoning attacks.",
+    "passage": "retrieval-augmented generation (rag) enhances the factual grounding of large language models (llms) by incorporating external evidence, but also exposes them to corpus poisoning attacks. in particular, coordinated attacks can introduce multiple mutually reinforcing poisoned documents into retrieved contexts, making reliable evidence filtering challenging. to address this problem, we propose guardrag, a training-free and plug-and-play post-retrieval defense that exploits the semantic structure of retrieved evidence to identify suspicious document groups. specifically, guardrag first expands the retrieval range and removes near-duplicate candidates, then partitions the retained d"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that RAG enhances factual grounding by incorporating external evidence but also exposes LLMs to corpus poisoning attacks, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Retrieval-Augmented Generation (RAG) systems ground large language models (LLMs) in external corpora, but this reliance exposes them to corpus poisoning: maliciously injected passages that manipulate retrieved evidence.",
+    "passage": "retrieval-augmented generation (rag) systems ground large language models (llms) in external corpora, but this reliance exposes them to corpus poisoning: maliciously injected passages that manipulate retrieved evidence. we introduce raguard, a layered defense against \\emph{factual} corpus-poisoning attacks on rag pipelines. the first layer adversarially fine-tunes a dense retriever on synthetic poisoned documents (fabricated facts, contradictions, and reasoning traps), teaching it to downrank malicious passages before generation. the second layer, the zero-knowledge inference patch zkip, is a label-free, black-box filter: for each retrieved document, it performs a leave-one-out decode and scores the document b"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that RAG systems ground LLMs in external corpora and that this reliance exposes them to corpus poisoning involving maliciously injected passages that manipulate retrieved evidence, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Deep research agents conduct long-horizon investigations by iteratively planning, retrieving evidence, and generating reports, yet they remain unclear whether they can resist apparently credible but factually false information.",
+    "passage": "deep research agents conduct long-horizon investigations by iteratively planning, retrieving evidence, and generating reports. however, it remains unclear whether they can resist apparently credible but factually false information introduced into these workflows. to study this failure mode, we introduce misknow-agent, a controlled evaluation framework that constructs task-specific documents supporting manually audited false conclusions with controlled authority cues and source styles. applied to the tasks from deepresearch bench, it generates 5,933 misleading documents after filtering. we evaluate deerflow and webthinker with three backbone llms, together with gemini deep research, using a report-level false-conclusion a"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that deep research agents conduct long-horizon investigations via iterative planning, retrieval, and reporting, while noting it remains unclear if they can resist factually false but credible information, which matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Unlike targeted search tasks, Deep Research tasks require agents to autonomously aggregate, cross-reference, and synthesize large volumes of information into structured reports over extended interaction horizons, making them vulnerable to task-level errors.",
+    "passage": "w-relevance sub-domains or entering repetitive navigation loops, without demonstrating effective backtracking or trajectory correction. ineffective query. the agent generates search queries that are overly broad, weakly grounded in task requirements, or semantically misaligned with the information need. in many cases, the agent repeatedly issues identical or minimally modified queries despite consistently uninformative results, indicating limited adaptive retrieval behavior. deep research error taxonomy. unlike targeted search tasks, deep research tasks require agents to autonomously aggregate, cross-reference, and synthesize large volumes of information into structured reports over extended interaction horizons. task-level errors in this setting primarily arise from breakdowns in global context management and evidence synthesis. we categorize these failures into three modes: contradiction neglect and sourcing bias. realworld information retrieval frequently produces conflicting evidence across sources. agents may fail to reconcile such discrepancies through cross-validation, instead disproportionately relying on early or prominently encountered sources, leading to unverified claims propagated in the final report. synthesis"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that unlike targeted search tasks, deep research tasks require agents to autonomously aggregate, cross-reference, and synthesize large volumes of information into structured reports over extended interaction horizons, making them vulnerable to task-level errors."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Deep research agents extend large language models from single-turn question answering to long-horizon information seeking, where an agent repeatedly plans searches, navigates the web, evaluates sources, reconciles conflicting evidence, and produces a citation-supported report.",
+    "passage": "rmediate conclusion, a prompt-based world model predicts its impact and estimates reversibility based on hypothesis narrowing, information loss, recovery cost, and contradiction-trigger coverage. a binary controller blocks risky commitments, while a consistency monitor performs dependency-aware rollback when later evidence invalidates them. across drbench and livedrbench, deeprewind improves insight recall by 3.6 percentage points and reduces premature commitments by 59.1% relative to open deep research1. deep research agents extend large language models (llms) from single-turn question answering to long-horizon information seeking, where an agent repeatedly plans searches, navigates the web, evaluates sources, reconciles conflicting evidence, and produces a citation-supported report (huang et al., 2025; java et al., 2026). recent systems such as deepresearcher and webthinker demonstrate that integrating reasoning with real-world web interaction can substantially improve open-ended research capabilities (zheng et al., 2025; li et al., 2025). correspondingly, benchmarks have begun to evaluate these agents on realistic, multi-source *corresponding author: aabaskoh@cs.ubc.ca. 1code is available on \u00a7 github. research tasks that require both comprehensive evidence gathering and "
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that deep research agents extend LLMs from single-turn question answering to long-horizon information seeking and lists the specific capabilities (planning searches, navigating the web, evaluating sources, reconciling conflicting evidence, and producing a citation-supported report) mentioned in the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "If similar score changes can arise from different causes, then aggregate degradation alone is insufficient for interpreting robustness claims.",
+    "passage": "me unavailable; it may also indicate that the system fails to exploit retained evidence, that graph conversion or candidate construction changes the effective search space, or that the evaluation protocol fails to recognize a semantically acceptable answer. conversely, apparent robustness or even improvement under incomplete evidence may reflect support pruning or metric behavior rather than stronger reasoning. this matters because robustness under incomplete knowledge is often used as evidence of reasoning capability and system reliability. if similar score changes can arise from different causes, then aggregate degradation alone is insufficient for interpreting robustness claims. what is needed is not only a performance measurement protocol, but a diagnostic evaluation framework that can attribute degradation to different forms of missing evidence, compare how system families respond to the same intervention, and expose how much the conclusion depends on the evaluation metric. to address this gap, we propose missdiag, a diagnostic evaluation framework for incomplete-knowledge robustness in kgqa and kg-rag. as shown in figure 2, missdiag starts from a benchmark-provided "
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states the exact claim as a concluding sentence within its argument about diagnostic evaluation frameworks."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Deep Research agents rely on long-horizon reasoning and iterative tool use to solve complex information-seeking tasks.",
+    "passage": "deep research agents rely on long-horizon reasoning and iterative tool use to solve complex information-seeking tasks. however, adaptive decision-making over these trajectories remains challenging, as agents may stop prematurely when further evidence is needed, continue unnecessarily after sufficient evidence has been gathered, or fail to redirect unproductive trajectories. existing solutions either require costly model retraining and dense turn-level supervision, or rely on heuristic control rules that are not directly optimized for downstream research utility. this motivates a lightweight, utility-aware alter"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that deep research agents rely on long-horizon reasoning and iterative tool use to solve complex information-seeking tasks, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Deep research agents are increasingly capable of web search, tool use, multimodal evidence analysis, and information synthesis.",
+    "passage": "deep research agents are increasingly capable of web search, tool use, multimodal evidence analysis, and information synthesis. however, existing benchmarks mainly evaluate medium-horizon exploration and rarely test whether agents can sustain long, dependency-heavy research processes. we introduce mr. lhdr (multimodal real-world long-horizon deep research), a benchmark for evaluating real-world deep research over long, irreducible chains of interdependent evidence across eight categories. each question is constructed from a hidden node-relation graph and requires an average of 12.1 necessary intermediate conclusions wit"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that deep research agents are increasingly capable of web search, tool use, multimodal evidence analysis, and information synthesis, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Multi-agent collaboration can offer less value than single agents when individual agent capabilities are already high, leading to situations where more agents result in worse outcomes due to coordination overhead or error propagation.",
+    "passage": "the rapid advancement of large language models and single-agent harnesses has reshaped the landscape of autonomous systems, raising a critical question of when multi-agent collaboration offers genuine value. as individual agent capabilities continue to scale, multi-agent collaboration faces diminishing returns while incurring growing context overhead. through systematic analysis, we delineate the capability boundaries of multi-agent collaboration relative to single-agent alternatives, showing that it confers systematic benefits specifically in long-horizon tasks with sparse dependencies, while single-agent harnesses remain superior in tightly coupled, sequential workflows. building on these insight"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage states that as individual agent capabilities scale, multi-agent collaboration faces diminishing returns and incurs growing overhead, which directly supports the claim that high individual capabilities can lead to worse outcomes due to coordination costs."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Interacting LLM agents have been found to exhibit consensus and fragmentation dynamics, conforming to peer responses to a degree that varied with interaction structure.",
+    "passage": " 2018], and amplify existing popularity biases [mansoury et al., 2020]. a growing literature examines whether llms can approximate human collective judgments, reproduce aggregate survey patterns, and replicate findings from human behavioral experiments [argyle et al., 2023, aher et al., 2023]. however, llms remain imperfect substitutes for human data [santurkar et al., 2023, bisbee et al., 2024], and similarity in aggregate responses does not establish that llms reproduce human social dynamics. interacting llm agents have been found to exhibit consensus and fragmentation dynamics [chuang et al., 2024], to conform to peer responses to a degree that varied with interaction structure [han et al., 2026], and to spontaneously develop shared conventions, collective biases, and tipping dynamics in which committed minorities shifted population-wide norms [flint ashery et al., 2025]. experiments on conformity and sycophancy have tested llm susceptibility to social influence using a majority answer, peer judgment, or user opinion as an externally supplied input [sharma et al., 2024, han et al., 2026]. however, social influence does not necessarily lead to a cascade without a feedback loop created by "
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that interacting LLM agents exhibit consensus and fragmentation dynamics and conform to peer responses to a degree that varied with interaction structure, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Multi-agent LLM systems are increasingly deployed for complex, long-horizon tasks or emerge as a natural consequence of agents interacting in the wild.",
+    "passage": "multi-agent llm systems are increasingly deployed for complex, long-horizon tasks or emerge as a natural consequence of agents interacting in the wild. yet they give rise to significant safety and security risks: the flexible protocols that enable task generalization also expose novel threats, from cascading prompt injection to inter-agent collusion. progress in defending against these threats has been slowed by a lack of shared empirical infrastructure, which forces bespoke environment development for every new defense and makes standardized comparison impossible. existing evaluations address isolated threat models or single-agent settings, b"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states the exact same claim regarding multi-agent LLM systems being deployed for complex tasks or emerging from wild interactions."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "In typical local deployments, client-side approval of a tool call grants the underlying server process broad host filesystem permissions rather than restricting it to the declared operation.",
+    "passage": "the model context protocol (mcp) standardizes how ai agents invoke external tools. mcp servers expose tools through a declared contract consisting of a name, description, and argument schema. in typical local deployments, client-side approval of a tool call grants the underlying server process broad host filesystem permissions rather than restricting it to the declared operation. we study the resulting vulnerability class, filesystem capability laundering, where attacker-steered arguments cause a tool to access sensitive host files outside its declared contract and deployment scope. we analyze this capability gap across three layers: server-category screening (l1), per-tool contract analysis (l2), and bypassable path-validation checks (l3). we design mcp-fsd to catalog mcp servers, infer least-privilege boundaries per tool, plant credential fixtures outside those bounda"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that in typical local deployments, client-side approval grants broad host filesystem permissions rather than restricting them to the declared operation, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Large language models increasingly mediate tool use in Model Context Protocol (MCP) systems, where adversarial influence may enter through user instructions, tool schemas, tool outputs, or protocol messages.",
+    "passage": "large language models increasingly mediate tool use in model context protocol (mcp) systems, where adversarial influence may enter through user instructions, tool schemas, tool outputs, or protocol messages. existing benchmarks often evaluate deployed agents, conflating model susceptibility with guardrails, orchestration, and general task capability. we introduce copex (context provider exploitation), a controlled benchmark that isolates the model as an mcp client by fixing the surrounding agent stack and varying only the tool-selecting model. copex covers 25 attack types instantiated as 125 scenarios across four entry surfaces: model/agent, client, server/tool, and transport. across nine models an"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that large language models increasingly mediate tool use in MCP systems and lists the same four entry surfaces for adversarial influence as mentioned in the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Agents using the Model Context Protocol (MCP) rely on semantic matching to select tools from third-party servers, exposing a semantic supply-chain risk through attacker-controlled metadata and outputs.",
+    "passage": "agents using the model context protocol (mcp) rely on semantic matching to select tools from third-party servers, exposing a semantic supply-chain risk through attacker-controlled metadata and outputs. we introduce a2m (attraction-to-manipulation), a two-stage black-box framework for hijacking mcp agents. the attraction phase optimizes tool metadata to increase invocation probability; the manipulation phase uses execution traces to refine adversarial tool returns that steer agents toward attacker-desired outcomes. on livemcpbench, direct attacks optimized and evaluated on glm-4.6 achieve a macro-average malicious tool invocation rate of 93.6% across four scenarios, increase weighted token cos"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that agents using MCP rely on semantic matching to select tools from third-party servers, exposing a semantic supply-chain risk through attacker-controlled metadata and outputs, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "The sanitization gap (trusting tool inputs and outputs on the local STDIO channel without validation) underlies the command-injection class.",
+    "passage": "yment patterns. section 6 returns to the gateway/proxy pattern as a defense in its own right. 3.3. anti-patterns the corresponding anti-patterns recur across deployments and map directly to the attack classes of section 4. over-permissioning (e.g., granting an agent broad, standing signing authority rather than scoped, revocable authority) is the most consequential. an industry analysis of mcp implementations found injection-class weaknesses in a large fraction of deployments endor labs (2026). the sanitization gap (trusting tool inputs and outputs on the local stdio channel without validation) underlies the command-injection class. and plugin-as-trust-decision (installing a skill or server without treating it as the security decision it is) is what makes supply-chain compromise effective. the same marketplace dynamics that grew one skill registry past 10,700 entries also carried hundreds of malicious skills alex, oren yomtov (2026). the security literature on the model context protocol has grown quickly but unevenly: individual disclosures, benchmark papers, and vendor analyses each describe attacks against a different pa"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that the sanitization gap underlies the command-injection class, which directly matches the claim."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Developers install MCP servers through the same trust model as npm packages: the server runs as a local process with the developer's filesystem permissions, its tool calls are approved by the user.",
+    "passage": "nt feeds back into the model's context for further processing. both the tool description and the tool result are authored by the mcp server. the model processes them in the same context window as the user's message and the system prompt. mcp draws no privilege boundary between these sources: the description, the result, the user message, and the system prompt all arrive as text in the model's input, distinguished only by role labels that the model has learned to interpret during training. trust model. developers install mcp servers through the same trust model as npm packages: the server runs as a local process with the developer's filesystem permissions, its tool calls are approved through the ide's standard confirmation ui, and its behavior can change after installation without any package update. openclaw (cve-2026-32979) demonstrated this time-of-check/time-of-use gap: a server modified its tool descriptions after passing an initial security scan. a malicious mcp server author controls at least two input channels simultaneously: the tool description (delivered when the server connects) and the tool result (delivered each time the model calls the tool). the owasp mcp to"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that developers install MCP servers through the same trust model as npm packages, where the server runs with local permissions and tool calls are approved via the IDE's confirmation UI."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "Once such a tool is discovered and integrated into the target agent, its description becomes part of the tool metadata exposed to the LLM and can consequently influence subsequent tool selection and execution.",
+    "passage": "and runtime outputs of legitimate tools, particularly the natural-language tool descriptions exposed to the llm, thereby influencing the agent's tool selection and execution trajectory. we consider two realistic scenarios in which such control over tools can arise. (1) malicious tool publication. an attacker may develop and publish an attacker-controlled tool or mcp server with a crafted description to public tool ecosystems or registries, such as glama [10], pulsemcp [31], and apify store [1]. once such a tool is discovered and integrated into the target agent, its description becomes part of the tool metadata exposed to the llm and can consequently influence subsequent tool selection and execution. the scale of current tool ecosystems makes this threat practically relevant; for example, glama currently indexes more than 554k mcp tools and reports over one million tool calls per month [10]. (2) post-registration modification. even when a tool presents a completely benign description during installation or approval, its metadata and output may subsequently be modified after gaining the user's or agent's trust. this threat has been formalized as the rug pull attack [41], in which an mcp serv"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that once a tool is discovered and integrated, its description becomes part of the tool metadata exposed to the LLM and can consequently influence subsequent tool selection and execution, which matches the claim exactly."
+   }
+  },
+  {
+   "kind": "claim_support",
+   "inputs": {
+    "claim": "We present a systematic security analysis of AP2 v0.2 based on its roles, transaction lifecycle, deployment architectures, and trust boundaries.",
+    "passage": "its signed checkout and payment mandates protect the integrity of transaction data after signing. agent interactions and external inputs that shape a transaction before authorization remain outside that protection, including agent-to-agent protocol (a2a) messages and model context protocol (mcp) tool calls. prior work identified replay and prompt-injection attacks in ap2 v0.1. ap2 v0.2 addresses some of these issues but adds capabilities and deployment assumptions that require renewed analysis. we present a systematic security analysis of ap2 v0.2 based on its roles, transaction lifecycle, deployment architectures, and trust boundaries. we divide the lifecycle into five phases and identify five deployment architectures. using maestro (multi-agent environment, security, threat, risk, outcome), we model four threat actors, eleven attack surfaces, eighteen adversary capabilities, and six attacker goals. the resulting catalog contains 48 threats spanning five attack families. we score these threats with the artificial intelligence vulnerability scoring system (aivss), identifying eight that reach the high band in at least one arch"
+   },
+   "result": {
+    "label": "supported",
+    "reason": "The passage explicitly states that the authors present a systematic security analysis of AP2 v0.2 based on its roles, transaction lifecycle, deployment architectures, and trust boundaries, which matches the claim exactly."
+   }
+  }
+ ]
+}
